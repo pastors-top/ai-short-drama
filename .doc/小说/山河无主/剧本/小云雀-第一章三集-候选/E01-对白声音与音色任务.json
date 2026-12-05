@@ -1,0 +1,156 @@
+{
+  "episode": "C001-E01",
+  "script_sha256": "09DF34983EA11E445723EBEAAA8393771AF43474454C97D74DDBB850FF2858A0",
+  "profiles": [
+    {
+      "role": "江砚",
+      "source_card": "../../cast/江砚.md",
+      "source_sha256": "5E82B7DC42A13000C0DA51A1C26D32F983B66A33815B455A92856C1482EE3885",
+      "tts": {
+        "engine": "ming",
+        "weights": ".models/tts/Ming-3.0-tts-0.5B/weights",
+        "python": ".models/tts/Ming-3.0-tts-0.5B/runtime/venv/Scripts/python.exe",
+        "runner": ".models/tts/Ming-3.0-tts-0.5B/runtime/run_infer.py",
+        "style": "性别: 男童.\n\n音高: 中音.\n\n语速: 节奏明快.\n\n音量: 声音清晰.\n\n年龄: 十二岁.\n\n清晰度: 吐字清晰.\n\n流畅度: 表达流利.\n\n口音: 标准普通话.\n\n音色质感: 清亮偏薄略带沙，不尖细.\n\n情绪: 平静中带一点机灵.\n\n语调: 句尾轻轻上扬.\n\n性格: 机灵、倔强、不外露.",
+        "task": "FREEFORM",
+        "instruction": "性别: 男童.\r\n\r\n音高: 中音.\r\n\r\n语速: 节奏明快.\r\n\r\n音量: 声音清晰.\r\n\r\n年龄: 十二岁.\r\n\r\n清晰度: 吐字清晰.\r\n\r\n流畅度: 表达流利.\r\n\r\n口音: 标准普通话.\r\n\r\n音色质感: 清亮偏薄略带沙，不尖细.\r\n\r\n情绪: 平静中带一点机灵.\r\n\r\n语调: 句尾轻轻上扬.\r\n\r\n性格: 机灵、倔强、不外露.",
+        "seed": 1895,
+        "temperature": 0.0,
+        "breathing": true,
+        "post": {
+          "notch": true,
+          "lowpass": false
+        }
+      },
+      "acceptance": "UNVERIFIED"
+    },
+    {
+      "role": "老周婆",
+      "source_card": "../../cast/老周婆.md",
+      "source_sha256": "494527410320CF8AA1E9B592C8BEAE88ADFD52FDCD712F11C27256B53C4FD13A",
+      "tts": {
+        "engine": "ming",
+        "weights": ".models/tts/Ming-3.0-tts-0.5B/weights",
+        "python": ".models/tts/Ming-3.0-tts-0.5B/runtime/venv/Scripts/python.exe",
+        "runner": ".models/tts/Ming-3.0-tts-0.5B/runtime/run_infer.py",
+        "style": "性别: 男童.\n\n音高: 中音.\n\n语速: 节奏明快.\n\n音量: 声音清晰.\n\n年龄: 十二岁.\n\n清晰度: 吐字清晰.\n\n流畅度: 表达流利.\n\n口音: 标准普通话.\n\n音色质感: 清亮偏薄略带沙，不尖细.\n\n情绪: 平静中带一点机灵.\n\n语调: 句尾轻轻上扬.\n\n性格: 机灵、倔强、不外露.",
+        "task": "FREEFORM",
+        "instruction": "性别: 女.\r\n\r\n音高: 高音.\r\n\r\n语速: 语速极快.\r\n\r\n音量: 声音清晰.\r\n\r\n年龄: 五十八岁.\r\n\r\n清晰度: 吐字清晰.\r\n\r\n流畅度: 表达流利.\r\n\r\n口音: 标准普通话.\r\n\r\n音色质感: 高而亮，带哭腔底子.\r\n\r\n情绪: 絮絮叨叨，像在翻旧账.\r\n\r\n语调: 絮叨起伏，句尾带哭腔的颤音.\r\n\r\n性格: 絮叨、市井.",
+        "seed": 1895,
+        "temperature": 0.0,
+        "breathing": true,
+        "post": {
+          "notch": true,
+          "lowpass": false
+        }
+      },
+      "acceptance": "UNVERIFIED"
+    }
+  ],
+  "events": [
+    {
+      "id": "D1",
+      "role": "老周婆",
+      "text": "起来，今天有钱的活。韩家。老爷子昨儿后半夜咽的气，孝子哭不出来，前头请的被主家掀了脸。",
+      "status": "NOT_PRODUCTION_ACCEPTED",
+      "render_mode": "按自然句制作，试听并校对原文后对时"
+    },
+    {
+      "id": "D2",
+      "role": "江砚",
+      "text": "哭什么辈分？",
+      "status": "NOT_PRODUCTION_ACCEPTED",
+      "render_mode": "按自然句制作，试听并校对原文后对时"
+    },
+    {
+      "id": "D3",
+      "role": "老周婆",
+      "text": "孙子辈。哭是哭，钱是钱。",
+      "status": "NOT_PRODUCTION_ACCEPTED",
+      "render_mode": "按自然句制作，试听并校对原文后对时"
+    },
+    {
+      "id": "D4",
+      "role": "江砚",
+      "text": "价怎么算？",
+      "status": "NOT_PRODUCTION_ACCEPTED",
+      "render_mode": "按自然句制作，试听并校对原文后对时"
+    },
+    {
+      "id": "D5",
+      "role": "老周婆",
+      "text": "一场五十文，三十归你，二十归我。",
+      "status": "NOT_PRODUCTION_ACCEPTED",
+      "render_mode": "按自然句制作，试听并校对原文后对时"
+    },
+    {
+      "id": "D6",
+      "role": "老周婆",
+      "text": "不管写的什么，你哭爷爷。",
+      "status": "NOT_PRODUCTION_ACCEPTED",
+      "render_mode": "按自然句制作，试听并校对原文后对时"
+    },
+    {
+      "id": "D7",
+      "role": "江砚",
+      "text": "跪右边那位不哭，我一个外人干嚎，不怕人说？",
+      "status": "NOT_PRODUCTION_ACCEPTED",
+      "render_mode": "按自然句制作，试听并校对原文后对时"
+    },
+    {
+      "id": "D8",
+      "role": "老周婆",
+      "text": "他是孝子，你哭爷爷，两码事。他哭不出来，才轮到你挣这五十文。",
+      "status": "NOT_PRODUCTION_ACCEPTED",
+      "render_mode": "按自然句制作，试听并校对原文后对时"
+    },
+    {
+      "id": "W1",
+      "role": "江砚",
+      "text": "爷爷啊——我那从小疼我的爷爷啊，你走的时候连一句话都没给我留下。我上回见你，还是八月十五，你坐在门槛上剥一个石榴，剥了一下午，籽一颗一颗吐在手心里，说慢慢吃，没人跟你抢——",
+      "status": "NOT_PRODUCTION_ACCEPTED",
+      "render_mode": "表演声，需专门验证，不能以普通TTS念字代替"
+    },
+    {
+      "id": "C2",
+      "role": "江砚",
+      "text": "啊——呜——爷爷啊——",
+      "status": "NOT_PRODUCTION_ACCEPTED",
+      "render_mode": "表演声，需专门验证，不能以普通TTS念字代替"
+    },
+    {
+      "id": "C1",
+      "role": "江砚",
+      "text": "呜",
+      "status": "NOT_CREATED",
+      "render_mode": "试声失败，非正常起哭"
+    },
+    {
+      "id": "NW",
+      "role": "江砚",
+      "text": null,
+      "status": "NOT_CREATED",
+      "render_mode": "无词哭声跑调、被踢后恢复"
+    },
+    {
+      "id": "C3",
+      "role": "韩家孝子",
+      "text": null,
+      "status": "NOT_CREATED",
+      "render_mode": "抽气、袖布闷哭和漏声，不念字"
+    },
+    {
+      "id": "C4",
+      "role": "江砚",
+      "text": null,
+      "status": "NOT_CREATED",
+      "render_mode": "接半句哭声后收住"
+    }
+  ],
+  "sample_findings": {
+    "jiang_D7_seconds": 5.04,
+    "conclusion": "仅技术试制；自动识别未可靠对上文本；未通过听感和文本核对，不用于锁定镜长",
+    "zhou_D1_seconds": 24.4,
+    "zhou_D1a_seconds": 18.48
+  }
+}

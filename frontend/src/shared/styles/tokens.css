@@ -1,0 +1,111 @@
+/*
+ * tokens.css · 视觉基线变量（已冻结，见 .doc/开发计划/前端工作台与视觉基线-说明.md:43-49）
+ * 调性：克制 · 专业 · 高密度信息
+ * 仅变量，不含任何组件样式；未引入前端框架。
+ */
+
+:root {
+  color-scheme: light dark;
+
+  /* 字体栈 · 中文长文用 LXGW WenKai，界面用 IBM Plex，禁止替换为通用无衬线 */
+  --font-longform: "LXGW WenKai", "霞鹜文楷", serif;
+  --font-ui: "IBM Plex Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  /* 字体特性 · 中文与等宽数字在高密度表格里需要定宽 */
+  --font-feature-numeric: "tnum" 1, "lnum" 1;
+
+  /* 字号 · clamp() 流体 12 / 14 / 16 / 20 / 28 */
+  --font-size-100: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --font-size-200: clamp(0.875rem, 0.84rem + 0.17vw, 0.9375rem);
+  --font-size-300: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --font-size-400: clamp(1.25rem, 1.18rem + 0.35vw, 1.375rem);
+  --font-size-500: clamp(1.75rem, 1.62rem + 0.65vw, 2rem);
+
+  /* 行高 · 长文与界面分开，长文更松 */
+  --line-height-longform: 1.75;
+  --line-height-ui: 1.5;
+  --line-height-tight: 1.25;
+
+  /* 字重 */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  /* 间距 · 4 / 8 / 12 / 16 / 24 / 32 */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  /* 卡片圆角按密度 · 16 / 12 / 8px */
+  --radius-lg: 1rem;
+  --radius-md: 0.75rem;
+  --radius-sm: 0.5rem;
+
+  /* 颜色 · 浅 / 深两套，全部走 light-dark() */
+  --color-bg: light-dark(oklch(0.97 0.008 250), oklch(0.20 0.015 250));
+  --color-surface: light-dark(oklch(1 0 250), oklch(0.26 0.015 250));
+  --color-surface-raised: light-dark(oklch(0.985 0.005 250), oklch(0.30 0.015 250));
+  --color-border: light-dark(oklch(0.90 0.012 250), oklch(0.34 0.018 250));
+  --color-border-strong: light-dark(oklch(0.82 0.016 250), oklch(0.42 0.020 250));
+
+  --color-text: light-dark(oklch(0.26 0.020 250), oklch(0.94 0.008 250));
+  --color-text-muted: light-dark(oklch(0.50 0.016 250), oklch(0.72 0.012 250));
+  --color-text-subtle: light-dark(oklch(0.62 0.014 250), oklch(0.60 0.012 250));
+
+  /* 主强调 · oklch(0.62 0.14 250) 逐字冻结 */
+  --color-accent: oklch(0.62 0.14 250);
+  --color-accent-contrast: light-dark(oklch(0.99 0 250), oklch(0.18 0.015 250));
+
+  /* 语义色 · 以基值 + color-mix() 派生，不另起随机色相阶梯 */
+  --color-success-base: oklch(0.62 0.14 152);
+  --color-warning-base: oklch(0.72 0.15 78);
+  --color-danger-base: oklch(0.60 0.17 22);
+
+  --color-success: var(--color-success-base);
+  --color-warning: var(--color-warning-base);
+  --color-danger: var(--color-danger-base);
+
+  --color-success-soft: color-mix(in oklch, var(--color-success-base) 14%, var(--color-bg));
+  --color-warning-soft: color-mix(in oklch, var(--color-warning-base) 16%, var(--color-bg));
+  --color-danger-soft: color-mix(in oklch, var(--color-danger-base) 14%, var(--color-bg));
+  --color-accent-soft: color-mix(in oklch, var(--color-accent) 12%, var(--color-bg));
+
+  --color-success-border: color-mix(in oklch, var(--color-success-base) 38%, var(--color-border));
+  --color-warning-border: color-mix(in oklch, var(--color-warning-base) 40%, var(--color-border));
+  --color-danger-border: color-mix(in oklch, var(--color-danger-base) 38%, var(--color-border));
+
+  /* 遮罩与浮层 */
+  --color-overlay: light-dark(oklch(0.10 0.01 250 / 0.5), oklch(0.08 0.01 250 / 0.65));
+  --shadow-dialog: 0 1rem 4rem light-dark(oklch(0.10 0.01 250 / 0.20), oklch(0.05 0.01 250 / 0.45));
+
+  /* 阴影 · 单层低透明，无毛玻璃 */
+  --shadow-card: 0 1px 2px light-dark(oklch(0.26 0.020 250 / 0.06), oklch(0.10 0.010 250 / 0.32));
+  --shadow-card-raised: 0 1px 3px light-dark(oklch(0.26 0.020 250 / 0.10), oklch(0.10 0.010 250 / 0.40));
+
+  /* 焦点环 · 状态可见性，不用阴影堆叠 */
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+
+  /* 动效 · 仅状态变化用 ease-out-quart */
+  --motion-ease: cubic-bezier(0.165, 0.84, 0.44, 1);
+  --motion-duration-fast: 120ms;
+  --motion-duration-base: 180ms;
+  --motion-duration-slow: 260ms;
+
+  /* 布局 */
+  --grid-columns: 12;
+  --content-max-width: 96rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-ease: linear;
+    --motion-duration-fast: 0ms;
+    --motion-duration-base: 0ms;
+    --motion-duration-slow: 0ms;
+  }
+}

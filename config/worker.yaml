@@ -1,0 +1,6 @@
+python_path: 'C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe'
+runtime: native-windows
+# worker.py reads config/model-selection.json by default (MODEL_SELECTION_FILE overrides).
+token: ${WORKER_TOKEN}
+protocol_module: workers.worker-protocol
+heartbeat_interval_seconds: 15

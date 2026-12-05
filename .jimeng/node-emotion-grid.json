@@ -1,0 +1,16 @@
+{
+  "intent": "创建江砚表情九宫格图片节点",
+  "dryRun": false,
+  "mutations": [
+    {
+      "kind": "create_biz_node",
+      "nodeKind": "image",
+      "initialData": {
+        "nodeName": "江砚 - 表情九宫格",
+        "order": 2,
+        "createType": "user_created",
+        "episodes": ["E01"]
+      }
+    }
+  ]
+}

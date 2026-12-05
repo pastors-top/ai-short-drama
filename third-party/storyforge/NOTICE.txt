@@ -1,0 +1,37 @@
+StoryForge algorithm adaptations
+
+This project adapts selected algorithms and design mechanisms from two
+independent MIT-licensed projects. Their applications, user interfaces, model
+providers and automatic author-confirmation policies are not bundled here.
+
+1. XZZKANY/StoryForge
+   https://github.com/XZZKANY/StoryForge
+   Reviewed commit: 84747e649a2c094fffe7c207994b88328cd30c19
+   Copyright (c) 2026 XZZKANY
+   License: LICENSE-XZZKANY.txt (included in this directory)
+   Relevant upstream files:
+     packages/engine/src/kernel/factLedger.ts
+     packages/engine/src/kernel/canonContext.ts
+     packages/engine/src/loop/chapterSourceGuard.ts
+     packages/engine/src/loop/chapterWritingPipeline.ts
+
+2. yuanbw2025/storyforge
+   https://github.com/yuanbw2025/storyforge
+   Reviewed commit: 039caa13ee26b6bb7741268b75b59b2ebf034627
+   Copyright (c) 2026 yuanbw2025
+   License: LICENSE-yuanbw2025.txt (included in this directory)
+   Relevant upstream files:
+     src/lib/adaptation/source-manifest.ts
+     src/lib/adaptation/analysis.ts
+     src/lib/screenplay/production.ts
+     src/lib/screenplay/durable-production.ts
+
+Local adaptations implement source/dependency provenance, reviewed assertion
+and causal-state tracing, version-bound localized repairs, and conservative
+fact-key normalization. Java/Python interfaces are specific to this project.
+These mechanisms validate structural provenance, not semantic truth. They do
+not certify Holodeck's understanding or make model-extracted facts authoritative.
+
+The upstream copyright and permission notices are retained in full. Their MIT
+licenses apply to the respective upstream material, not automatically to all
+other code or models in this repository.

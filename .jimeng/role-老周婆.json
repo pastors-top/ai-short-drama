@@ -1,0 +1,9 @@
+{"intent":"创建角色节点 老周婆","dryRun":false,
+ "mutations":[{"kind":"create_biz_node","nodeKind":"role","initialData":{
+   "nodeName":"老周婆","order":2,"createType":"user_created",
+   "useContext":"山河无主 卷一 第一章 一场丧事","episodes":["E01"],
+   "basicInfo":{"name":"老周婆","appearanceName":"基础形象·冬装","stageTag":"卷一 纸马",
+     "label":"配角","isMainCharacter":false,"isMainImage":true,
+     "referName":"老周婆","unpromptable":false,"alias":["周婆"],
+     "description":"五十八岁的胖妇人，身高一米五五，走路身子晃。圆脸，满脸深褶，眼皮下垂，嘴角向下，下巴叠一层肉，左脸一颗带毛的痣。花白头发梳得一丝不乱，脑后一个髻，插一根银簪。大红花的棉袄 #B23A48，袖口油亮发乌，前襟有洗不掉的油点，深灰棉裤，黑布棉鞋。右手攥一块红手帕。全片唯一高饱和色就是这件袄。嗓门高亮带哭腔底子，语速极快，絮叨翻旧账。",
+     "biography":"安平城红白喜事的总揽，哭丧婆兼媒婆，替人找活也替人哭。三十年里城里谁家死人都经她的手。这一场是她把江砚领到韩家门上，五十文里抽二十。"}}}]}

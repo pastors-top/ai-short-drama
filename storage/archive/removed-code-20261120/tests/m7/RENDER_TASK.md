@@ -1,0 +1,9 @@
+# M7 render task
+
+Register pre-positioned project media with `POST /api/v1/projects/{projectId}/media-assets`: `{objectKey,sha256,sizeBytes,mediaType}`. Keys must be `media/{projectId}/{name}.{mp4|mov|mkv|wav|mp3|m4a}`; the user declaration is marked `USER_REPORTED`, not independently verified. Files must already exist under the worker's `STORAGE_ROOT`; no upload or cross-machine transfer is implemented. List registered and exported media with `GET` on the same path.
+
+Create an immutable timeline version using `/api/v1/timeline-versions`, then submit `POST /api/v1/slice/tasks` with `Idempotency-Key` and `{projectId,type:"RENDER_EXPORT",parameters:{timelineVersionId}}`. Only the version ID is accepted: claim delivers the database-owned snapshot and manifest. Configure `M7_FFMPEG` as a trusted local FFmpeg binary. The worker advertises render capability only when set, stages and hashes inputs via `workers/media-worker/ffmpeg_runner.py`, then verifies and publishes `renders/{projectId}/{taskId}/{attempt}.mp4` under `STORAGE_ROOT`. The control plane records its reported hash, size and `WORKER_REPORTED` provenance in `media_assets`; it does not independently access the worker's files.
+
+The renderer supports contiguous video clips and at most one full-length audio clip; unsupported layouts, missing or altered inputs and FFmpeg errors fail the task. Inputs must be trusted media and the worker must run in a restricted OS environment before accepting untrusted media, as the renderer README explains. No distributed transfer, preview, subtitle burn-in, retries beyond lease expiration, or lease renewal is provided.
+
+Isolated PostgreSQL 16 and FFmpeg end-to-end evidence: `.temp/20261111-control-plane-test/m7/run.py` and `results.json`; test includes V1–V15, real synthetic input, output ffprobe and hash, idempotent task submission, cross-project rejection, and altered input failure. It does not test cross-machine storage or adversarial media isolation.

@@ -1,0 +1,12 @@
+*
+!deployment/gpu-worker/
+!workers/pipeline-worker/
+!workers/local-worker/model_selection.py
+!workers/local-worker/video_infer.py
+!workers/video-worker/
+!workers/native-h3/
+!workers/audio-worker/audio_runtime.py
+!config/image-providers.json
+**/__pycache__
+**/test_*.py
+**/tests/

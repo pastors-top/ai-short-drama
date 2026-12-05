@@ -1,0 +1,7 @@
+{"intent":"建 A01 分镜视频节点","dryRun":false,
+ "mutations":[
+  {"kind":"create_biz_node","nodeKind":"video","initialData":{
+    "nodeName":"A01 巷口晨雪","order":40,"createType":"user_created","episodes":["E01"],
+    "generation":{"count":1,"ratio":"9:16","duration":5,"parameterValues":{},"references":[],
+      "prompt":"固定机位，镜头完全不动，俯十五度往下看；腊月天没亮透，巷子里没有人；只有风在动：雪粒被西北风斜斜地卷过画面，墙根的浮雪被风推着走；雪面没有高光闪动，没有镜头晃动，没有变焦，24 帧每秒，电影感；5 秒内画面里不出现人、不出现动物、不出现新的物体，不出现任何文字。"}}}
+ ]}

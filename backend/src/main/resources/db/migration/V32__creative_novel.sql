@@ -1,0 +1,5 @@
+CREATE TABLE rw_creative_plans (id UUID PRIMARY KEY, project_id UUID NOT NULL REFERENCES projects(id), reference_id UUID NOT NULL REFERENCES rw_references(id), created_at TIMESTAMPTZ NOT NULL DEFAULT now());
+CREATE TABLE rw_creative_plan_chapters (id UUID PRIMARY KEY, plan_id UUID NOT NULL REFERENCES rw_creative_plans(id), chapter_number INT NOT NULL, title TEXT NOT NULL, brief TEXT NOT NULL, start_offset INT NOT NULL, end_offset INT NOT NULL, UNIQUE(plan_id,chapter_number));
+CREATE TABLE rw_creative_publications (reference_id UUID PRIMARY KEY REFERENCES rw_references(id), plan_id UUID NOT NULL REFERENCES rw_creative_plans(id), chapter_versions JSONB NOT NULL, created_at TIMESTAMPTZ NOT NULL DEFAULT now());
+CREATE TABLE rw_mode_references (project_id UUID NOT NULL REFERENCES projects(id), mode TEXT NOT NULL, reference_id UUID NOT NULL REFERENCES rw_references(id), PRIMARY KEY(project_id,mode));
+INSERT INTO rw_mode_references(project_id,mode,reference_id) SELECT p.id,m.mode,r.id FROM projects p CROSS JOIN (VALUES ('ORIGINAL'),('CREATION')) AS m(mode) JOIN LATERAL (SELECT id FROM rw_references WHERE project_id=p.id ORDER BY created_at DESC LIMIT 1) r ON true;

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>登录</title>
+<link rel="stylesheet" href="../../../frontend/src/shared/styles/tokens.css">
+<link rel="stylesheet" href="../../../frontend/src/shared/styles/bento.css">
+<link rel="stylesheet" href="states.css">
+</head>
+<body>
+  <input class="page-state__control" type="radio" name="page-state" id="s-loading" checked>
+  <label class="page-state__label" for="s-loading">生成中</label>
+  <input class="page-state__control" type="radio" name="page-state" id="s-empty">
+  <label class="page-state__label" for="s-empty">暂无内容</label>
+  <input class="page-state__control" type="radio" name="page-state" id="s-error">
+  <label class="page-state__label" for="s-error">未保存，请重试</label>
+  <input class="page-state__control" type="radio" name="page-state" id="s-success">
+  <label class="page-state__label" for="s-success">已保存</label>
+<main class="bento-grid">
+
+<section class="bento-card bento-card--lg" data-state="loading" aria-labelledby="page-loading-title-1" aria-busy="true">
+  <span class="bento-card__status">加载</span>
+  <h2 class="bento-card__title" id="page-loading-title-1">生成中</h2>
+  <p class="bento-card__meta">第 1 张 · lg</p>
+</section>
+<section class="bento-card bento-card--md" data-state="success" aria-labelledby="page-success-title-2">
+  <span class="bento-card__status">完成</span>
+  <h2 class="bento-card__title" id="page-success-title-2">已保存</h2>
+  <p class="bento-card__meta">第 2 张 · md</p>
+</section>
+</main>
+</body>
+</html>

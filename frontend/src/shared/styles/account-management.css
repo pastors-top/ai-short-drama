@@ -1,0 +1,21 @@
+.account-page { display: grid; gap: var(--space-6); width: 100%; max-width: 85rem; margin: 0 auto; padding: var(--space-6); box-sizing: border-box; }
+.account-heading { display: flex; align-items: start; justify-content: space-between; gap: var(--space-4); }
+.account-heading h1 { margin: var(--space-2) 0; }
+.account-heading > button { flex-shrink: 0; }
+.account-actions { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
+.account-form { padding: var(--space-4); border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); display: grid; gap: var(--space-3); }
+.account-form h2 { margin: 0; }
+.account-form fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: var(--space-3); min-width: 0; }
+.account-page .account-form input:not([type=checkbox]), .account-page .account-form select { width: 100%; max-width: 36rem; min-height: 2.75rem; }
+.account-form small { color: var(--color-text-muted); }
+.account-check { display: flex; align-items: center; gap: var(--space-2); }
+.account-table-wrap { overflow-x: auto; }
+.account-table { width: 100%; border-collapse: collapse; text-align: left; }
+.account-table th, .account-table td { padding: var(--space-4) var(--space-3); border-bottom: 1px solid var(--color-border); vertical-align: middle; }
+.account-table th { color: var(--color-text-muted); font-weight: 500; white-space: nowrap; }
+.account-table small { display: block; color: var(--color-text-muted); margin-top: .3rem; }
+.account-table .account-disabled { color: var(--color-danger); }
+.account-error { padding: var(--space-3); background: var(--color-danger-soft); border: 1px solid var(--color-danger-border); border-radius: var(--radius-sm); }
+.account-notice { padding: var(--space-3); border: 1px solid var(--color-border); border-radius: var(--radius-sm); }
+.token-secret { font-family: var(--font-mono); }
+@media (max-width: 45rem) { .account-page { padding: var(--space-3); } .account-heading { flex-direction: column; } .account-form { padding: var(--space-3); } }

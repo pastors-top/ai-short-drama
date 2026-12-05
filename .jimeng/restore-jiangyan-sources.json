@@ -1,0 +1,19 @@
+{
+  "assetId": "14523743486732",
+  "contentPatch": {
+    "appearanceInfo": {
+      "assetId": "7709130544215392792",
+      "candidatePippitAssetIds": { "14527456775436": true },
+      "description": "",
+      "imageSource": 0,
+      "pippitAssetId": "14530196342284"
+    },
+    "sourceInfos": {
+      "14530196342284": { "pippitAssetId": "14530196342284", "assetId": "7709130544215392792", "name": "国漫写实少年", "order": 0, "type": "image", "isMain": true },
+      "14526955342348": { "pippitAssetId": "14526955342348", "assetId": "7709119017470542398", "name": "14526955342348.jpg", "order": 1, "type": "image", "isMain": false },
+      "14527685741836": { "pippitAssetId": "14527685741836", "assetId": "7709122804319470104", "name": "14527685741836.jpg", "order": 2, "type": "image", "isMain": false },
+      "14559832409612": { "pippitAssetId": "14559832409612", "assetId": "7709342793906946585", "name": "直出-立绘-20261118", "order": 3, "type": "image", "isMain": false },
+      "14559839940364": { "pippitAssetId": "14559839940364", "assetId": "7709342868490846782", "name": "直出-表情格-20261118", "order": 4, "type": "image", "isMain": false }
+    }
+  }
+}

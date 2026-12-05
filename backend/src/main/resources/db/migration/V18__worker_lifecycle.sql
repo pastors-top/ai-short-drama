@@ -1,0 +1,1 @@
+CREATE TABLE worker_nodes (worker_id TEXT PRIMARY KEY, capabilities JSONB NOT NULL, version TEXT NOT NULL, last_seen_at TIMESTAMPTZ NOT NULL DEFAULT now(), created_at TIMESTAMPTZ NOT NULL DEFAULT now());

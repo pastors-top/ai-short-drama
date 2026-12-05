@@ -1,0 +1,1 @@
+CREATE TABLE rw_script_handoffs (script_id UUID PRIMARY KEY REFERENCES scripts(id), project_id UUID NOT NULL REFERENCES projects(id), source_version_id UUID NOT NULL UNIQUE REFERENCES rw_versions(id), payload_sha256 TEXT NOT NULL, episode_id UUID NOT NULL, created_at TIMESTAMPTZ NOT NULL DEFAULT now());

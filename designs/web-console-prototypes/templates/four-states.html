@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四态骨架 · 视觉基线</title>
+<link rel="stylesheet" href="../../../frontend/src/shared/styles/tokens.css">
+<link rel="stylesheet" href="../../../frontend/src/shared/styles/bento.css">
+</head>
+<body>
+<main class="bento-grid">
+
+<!-- 加载态 -->
+<section class="bento-card bento-card--lg" data-state="loading" aria-labelledby="state-loading-title" aria-busy="true">
+  <span class="bento-card__status">加载</span>
+  <h2 class="bento-card__title" id="state-loading-title">生成中</h2>
+  <p class="bento-card__meta">请等待</p>
+</section>
+
+<!-- 空态 -->
+<section class="bento-card bento-card--md" data-state="empty" aria-labelledby="state-empty-title">
+  <span class="bento-card__status">空</span>
+  <h2 class="bento-card__title" id="state-empty-title">暂无内容</h2>
+</section>
+
+<!-- 错误态 -->
+<section class="bento-card bento-card--md" data-state="error" aria-labelledby="state-error-title" role="alert">
+  <span class="bento-card__status">失败</span>
+  <h2 class="bento-card__title" id="state-error-title">未保存，请重试</h2>
+</section>
+
+<!-- 成功态 -->
+<section class="bento-card bento-card--sm" data-state="success" aria-labelledby="state-success-title">
+  <span class="bento-card__status">完成</span>
+  <h2 class="bento-card__title" id="state-success-title">已保存</h2>
+</section>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "credit_confirm_threshold": 2,
+  "providers": {
+    "xyq": {
+      "label": "小云雀",
+      "cli": "%APPDATA%\\npm\\node_modules\\@pippit-dev\\cli\\bin\\pippit-tool-cli.exe",
+      "team_id": "0",
+      "poll_seconds": 10,
+      "timeout_seconds": 1800,
+      "models": {
+        "Anycook标准版": {
+          "label": "AnyCook 标准版",
+          "cli_name": "Anycook标准版",
+          "max_count": 1,
+          "max_references": 6,
+          "ratios": {"16:9": "2", "9:16": "3", "4:3": "4", "3:4": "5", "1:1": "6", "21:9": "13"},
+          "resolutions": {"3K": 1}
+        },
+        "Anycook影视版": {
+          "label": "Anycook 影视版",
+          "cli_name": "Anycook影视版",
+          "max_count": 4,
+          "max_references": 6,
+          "ratios": {"16:9": "2", "9:16": "3", "4:3": "4", "3:4": "5", "1:1": "6", "21:9": "13"},
+          "resolutions": {"3K": 1}
+        }
+      }
+    }
+  }
+}

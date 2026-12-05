@@ -1,0 +1,3 @@
+# M7 isolated timeline integration test
+
+Run against a disposable PostgreSQL database only. Apply `schema.sql` then `backend/src/main/resources/db/migration/V14__timeline_versions.sql`; compile the two timeline version Java classes and `TimelineVersionIntegration.java` with the project's Spring, Jackson and PostgreSQL JDBC dependencies; run the harness with its sole argument set to the disposable JDBC URL. The harness creates fixtures and checks project ownership, immutable rows and assets, readback, and two concurrent edits from one base. It does not exercise HTTP authentication, Flyway ordering against all migrations, or the render task queue.

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-short-drama-native-h3"
+version = "0.1.0"
+description = "Offline standalone MiniMax H3 inference for the local production worker"
+requires-python = ">=3.12"
+license = {file = "LICENSE"}
+dependencies = ["torch>=2.5", "safetensors>=0.5", "numpy>=1.26", "einops>=0.8", "transformers>=5", "tokenizers>=0.21", "Pillow>=10"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["native_h3*"]
+
+[tool.setuptools.package-data]
+native_h3 = ["qwen25_tokenizer/*.json", "qwen25_tokenizer/*.txt", "tokenizer/*.json", "tokenizer/*.txt"]

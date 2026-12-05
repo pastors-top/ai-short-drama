@@ -1,0 +1,72 @@
+/*
+ * states.css · 四态切换（纯 CSS，无 JS）
+ * 依赖 tokens.css 与 bento.css；本文件只用 var(--*)，不写颜色 / 字号 / 间距字面量。
+ * 用法：body 直接子级放 4 个 name="page-state" 的 radio 与对应 label，
+ * 位于 <main class="bento-grid"> 之前；卡片按 data-state 归属四态。
+ */
+
+/* 默认隐藏：未选中任何态时不显示卡片，避免四态叠加 */
+.bento-grid .bento-card[data-state] {
+  display: none;
+}
+
+/* 生成中 */
+#s-loading:checked ~ .bento-grid .bento-card[data-state="loading"] {
+  display: block;
+}
+
+/* 暂无内容 */
+#s-empty:checked ~ .bento-grid .bento-card[data-state="empty"] {
+  display: block;
+}
+
+/* 未保存，请重试 */
+#s-error:checked ~ .bento-grid .bento-card[data-state="error"] {
+  display: block;
+}
+
+/* 已保存 */
+#s-success:checked ~ .bento-grid .bento-card[data-state="success"] {
+  display: block;
+}
+
+/* 切换控件本体：只做排版归一，禁用系统控件的尺寸差异 */
+.page-state__control {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.page-state__label {
+  display: inline-block;
+  margin-inline-end: var(--space-2);
+  padding-block: var(--space-1);
+  padding-inline: var(--space-2);
+  /* 用 outline 表达选中框，宽度不写字面量（默认 medium），颜色走 tokens */
+  outline-color: var(--color-border);
+  outline-style: solid;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-100);
+  line-height: var(--line-height-tight);
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: color var(--motion-duration-fast) var(--motion-ease),
+    outline-color var(--motion-duration-fast) var(--motion-ease),
+    background-color var(--motion-duration-fast) var(--motion-ease);
+}
+
+.page-state__label:hover,
+.page-state__label:focus-visible {
+  outline-color: var(--color-border-strong);
+  color: var(--color-text);
+}
+
+#s-loading:checked ~ .page-state__label[for="s-loading"],
+#s-empty:checked ~ .page-state__label[for="s-empty"],
+#s-error:checked ~ .page-state__label[for="s-error"],
+#s-success:checked ~ .page-state__label[for="s-success"] {
+  outline-color: var(--color-accent);
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+}

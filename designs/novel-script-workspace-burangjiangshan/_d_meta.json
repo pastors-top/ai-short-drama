@@ -1,0 +1,23 @@
+{
+  "type": "design",
+  "designSystems": [],
+  "primaryDesignSystem": null,
+  "assets": {
+    "不让江山长篇适配原型": {
+      "versions": [
+        {
+          "path": "index.html",
+          "createdAt": "2026-11-13T05:58:44.340Z",
+          "status": "needs-review",
+          "subtitle": "真实全文 · 1537条目录 · 编码与目录异常适配",
+          "viewport": {
+            "width": 1440,
+            "height": 960
+          }
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-13T05:58:44.341Z",
+  "updatedAt": "2026-11-13T05:58:44.341Z"
+}

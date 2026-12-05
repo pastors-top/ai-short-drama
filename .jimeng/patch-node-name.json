@@ -1,0 +1,10 @@
+{
+  "patches": [
+    {
+      "assetId": "14522817261580",
+      "op": "add",
+      "path": "/content/nodes/14571869233676/data/name",
+      "value": "江砚 - 表情九宫格"
+    }
+  ]
+}

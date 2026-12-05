@@ -1,0 +1,19 @@
+{"intent":"建韩家管事与韩家孝子角色节点","dryRun":false,
+ "mutations":[
+  {"kind":"create_biz_node","nodeKind":"role","initialData":{
+    "nodeName":"韩家管事","order":8,"createType":"user_created",
+    "useContext":"山河无主 卷一 第一章 一场丧事","episodes":["E01"],
+    "basicInfo":{"name":"韩家管事","appearanceName":"基础形象·冬装","stageTag":"卷一 纸马",
+      "label":"配角","isMainCharacter":false,"isMainImage":true,
+      "referName":"韩家管事","unpromptable":false,"alias":["管事"],
+      "description":"四十岁上下的瘦高男人，约一米七五，肩窄腰细站得直。脸上没什么肉，颧骨与下颌线硬，法令纹深，眼皮薄，眼珠略黄，短须剃得不齐。深灰褐长衫，半旧细棉不是绸，衣领浆过已软塌，两只袖筒布口磨得发亮。一手端小铜盘盛铜钱，一手插在袖筒里。黑布鞋起毛。",
+      "biography":"韩家粮行的管事，管钱也管人。韩老爷子咽气后一应丧仪由他支应，工钱由他一手按进哭丧人的掌心。他认得江砚他爹陈九。"}}},
+  {"kind":"create_biz_node","nodeKind":"role","initialData":{
+    "nodeName":"韩家孝子","order":9,"createType":"user_created",
+    "useContext":"山河无主 卷一 第一章 一场丧事","episodes":["E01"],
+    "basicInfo":{"name":"韩家孝子","appearanceName":"基础形象·青缎孝服","stageTag":"卷一 纸马",
+      "label":"配角","isMainCharacter":false,"isMainImage":true,
+      "referName":"韩家孝子","unpromptable":false,"alias":["孝子"],
+      "description":"二十余岁的年轻男人，中等身高，肩略垮。青缎子孝服是全场唯一缎面，领子拱到脖子后头，孝带系得歪，膝部布料磨出毛边。眼眶红、鼻头红、鼻涕挂下来没擦，下唇抖，袖口湿硬贴在腕子上。头发跪乱了。",
+      "biography":"韩老爷子的儿子，死者的独子。跪了一整夜哭不出来，被一个十二岁外来孩子的哭词拽出眼泪。"}}}
+ ]}

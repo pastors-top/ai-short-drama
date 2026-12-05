@@ -1,0 +1,684 @@
+{
+  "schema_version": 1,
+  "episode": "C001-E01",
+  "source_script": "山河无主_第一章_三集版_E01剧本_候选_v2.md",
+  "planning_source": "小云雀v2，已在本地修正技术核算",
+  "image_default": "Anycook标准版",
+  "ready_for_batch_video": false,
+  "planned_edit_seconds": 103,
+  "video_task_count": 25,
+  "generated_frames": 2573,
+  "assets": [
+    {
+      "name": "江砚",
+      "path": "D:/_code/_pastors/ai-short-drama/.doc/小说/山河无主/assets/cast/江砚/定妆_16x9_小云雀E01_v1.png",
+      "sha256": "7414c40db9beef02e56086eb7fbff9458b9e3b27c1029660ce496be50722243e",
+      "status": "特写与三视图拼版；待制单视角参考输入"
+    },
+    {
+      "name": "老周婆",
+      "path": "D:/_code/_pastors/ai-short-drama/.doc/小说/山河无主/assets/cast/老周婆/定妆_16x9_小云雀E01_v1.png",
+      "sha256": "a7b0e850258e90f72adb9acc454ca3844f89447fa5b5cc6d8cf992e9b4b30054",
+      "status": "红花袄修订版；待制单视角参考输入"
+    },
+    {
+      "name": "韩家孝子",
+      "path": "D:/_code/_pastors/ai-short-drama/.doc/小说/山河无主/assets/cast/韩家孝子/定妆_16x9_小云雀E01_v1.png",
+      "sha256": "1b5e895963ea4cbc7ddeb1ca3fda19cc50f07de6b07f712d98d82887e8572af3",
+      "status": "仅红眼状态，不能冒充哭前无泪状态或湿袖参考"
+    },
+    {
+      "name": "江家门外",
+      "path": "D:/_code/_pastors/ai-short-drama/.doc/小说/山河无主/assets/scene/江家门外清晨雪景_16x9_小云雀E01_v1.png",
+      "sha256": "0dc7d58f061cf52860e432aa3628d5f5685f7ab67994094a528aa9901d01725f",
+      "status": "清晨雪景"
+    },
+    {
+      "name": "韩家大门",
+      "path": "D:/_code/_pastors/ai-short-drama/.doc/小说/山河无主/assets/scene/韩家大门清晨飘雪_16x9_小云雀E01_v1.png",
+      "sha256": "191842c33271b589a6b00d54b1b15d61a0c5b6366f9a3d9368d0305314ae40e4",
+      "status": "清晨空景"
+    },
+    {
+      "name": "江家室内",
+      "path": "D:/_code/_pastors/ai-short-drama/.doc/小说/山河无主/assets/scene/江家灶边草铺清晨_16x9_小云雀E01_v1.png",
+      "sha256": "14aa2926b768c0ca3944913c75c66a7cf126402a7e8408a9f577af2aab0ce900",
+      "status": "草铺在室内；窗格反光待修"
+    },
+    {
+      "name": "灵堂",
+      "path": "D:/_code/_pastors/ai-short-drama/.doc/小说/山河无主/assets/scene/韩家灵堂纸活修订_16x9_小云雀E01_v1.png",
+      "sha256": "d49c53ae271a567ee78c2c7991c5368e98f0df701f9a52bcc7047e11f832ecba",
+      "status": "只用此版纸活布局，不复用旧版重复纸活图"
+    },
+    {
+      "name": "炭灰",
+      "path": "D:/_code/_pastors/ai-short-drama/.doc/小说/山河无主/assets/prop/半篮筛过炭灰_16x9_小云雀E01_v1.png",
+      "sha256": "69aafa53674666feb8d4aa20a90f5798abbdcd9a9abcd1428c3b8c75c30ed784",
+      "status": "浅篮置地取灰，不假设有提梁"
+    }
+  ],
+  "shots": [
+    {
+      "id": "C001-E01-S01",
+      "planned_start_seconds": 0,
+      "edit_seconds": 8,
+      "width": 512,
+      "height": 288,
+      "fps": 24,
+      "steps": 8,
+      "segment_frames": [
+        124,
+        73
+      ],
+      "generated_seconds": 8.208,
+      "route": "reference_images",
+      "status": "NOT_SUBMITTED_TIMING_AND_INPUTS_UNVERIFIED",
+      "visual_prompt": "真人实拍写实，唐宋之际中国北方小城市井，清晨冬雪，冷调低饱和，自然晨光，旧棉麻木纸材质。人物外貌、服装与参考图一致，横版16:9。\n地点/机位/景别：江家门槛外清晨雪巷，视平线中景。\n人物位置：老周婆蹲门槛外侧，浅口无提梁竹篮置于雪地，她手取灰撒在门槛沿，撒出一条贴着门槛的灰线（不新增木勺、不画弧线、不挎肘）。\n入镜状态：撒灰进行中，D1 开画即响。\n主要动作与可见结果：门槛沿灰线成形。\n出镜状态：撒灰收手，头微抬。\n轴线/视线：她面朝画左下（草铺方向）。",
+      "audio_policy": "丢弃H3原生音轨，使用已验收的独立后期声音；本轮声音未放行",
+      "segments": [
+        {
+          "part": 1,
+          "frames": 124,
+          "generated_seconds": 5.166667,
+          "planned_cut_seconds": 5.166667,
+          "conditioning": "reference_images",
+          "prompt_rule": "按本镜入画状态开始；实际图片条件输入必需",
+          "submit_enabled": false
+        },
+        {
+          "part": 2,
+          "frames": 73,
+          "generated_seconds": 3.041667,
+          "planned_cut_seconds": 2.833333,
+          "conditioning": "previous_segment_tail_frame_only",
+          "prompt_rule": "单个连续机位；先核对实际末帧状态再细化动作，不重演已完成的进门/起身/跪下动作",
+          "submit_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "C001-E01-S02",
+      "planned_start_seconds": 8,
+      "edit_seconds": 8,
+      "width": 512,
+      "height": 288,
+      "fps": 24,
+      "steps": 8,
+      "segment_frames": [
+        124,
+        73
+      ],
+      "generated_seconds": 8.208,
+      "route": "reference_images",
+      "status": "NOT_SUBMITTED_TIMING_AND_INPUTS_UNVERIFIED",
+      "visual_prompt": "真人实拍写实，唐宋之际中国北方小城市井，清晨冬雪，冷调低饱和，自然晨光，旧棉麻木纸材质。人物外貌、服装与参考图一致，横版16:9。\n地点/机位/景别：江家灶边草铺室内侧近景；门外老周婆声音经门口传入，保持内外空间关系，不把草铺移到雪地。\n人物动作顺序（v2 修正，与剧本一致）：起身 → 蹲身穿鞋塞棉花 → 站起；不再是躺着塞。\n入镜状态：刚起身，衣乱。\n主要动作与可见结果：棉花塞进鞋头、大鞋上脚、站起站稳。\n出镜状态：与老周婆同转向巷口。\n轴线/视线：江砚答话时视线朝老周婆（画左）。",
+      "audio_policy": "丢弃H3原生音轨，使用已验收的独立后期声音；本轮声音未放行",
+      "segments": [
+        {
+          "part": 1,
+          "frames": 124,
+          "generated_seconds": 5.166667,
+          "planned_cut_seconds": 5.166667,
+          "conditioning": "reference_images",
+          "prompt_rule": "按本镜入画状态开始；实际图片条件输入必需",
+          "submit_enabled": false
+        },
+        {
+          "part": 2,
+          "frames": 73,
+          "generated_seconds": 3.041667,
+          "planned_cut_seconds": 2.833333,
+          "conditioning": "previous_segment_tail_frame_only",
+          "prompt_rule": "单个连续机位；先核对实际末帧状态再细化动作，不重演已完成的进门/起身/跪下动作",
+          "submit_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "C001-E01-S03",
+      "planned_start_seconds": 16,
+      "edit_seconds": 3,
+      "width": 512,
+      "height": 288,
+      "fps": 24,
+      "steps": 8,
+      "segment_frames": [
+        73
+      ],
+      "generated_seconds": 3.042,
+      "route": "reference_images",
+      "status": "NOT_SUBMITTED_TIMING_AND_INPUTS_UNVERIFIED",
+      "visual_prompt": "真人实拍写实，唐宋之际中国北方小城市井，清晨冬雪，冷调低饱和，自然晨光，旧棉麻木纸材质。人物外貌、服装与参考图一致，横版16:9。\n地点/机位/景别：雪巷低机位跟拍背影中全景。\n人物：两人并肩快走，江砚左、老周婆右（确立全片左右）。\n入镜/出镜状态：画外走入→走向韩家大门方向。\n主要动作与可见结果：踏雪前行，脚印连串。\n轴线/视线：背影，无正面。",
+      "audio_policy": "丢弃H3原生音轨，使用已验收的独立后期声音；本轮声音未放行",
+      "segments": [
+        {
+          "part": 1,
+          "frames": 73,
+          "generated_seconds": 3.041667,
+          "planned_cut_seconds": 3,
+          "conditioning": "reference_images",
+          "prompt_rule": "按本镜入画状态开始；实际图片条件输入必需",
+          "submit_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "C001-E01-S04",
+      "planned_start_seconds": 19,
+      "edit_seconds": 4,
+      "width": 512,
+      "height": 288,
+      "fps": 24,
+      "steps": 8,
+      "segment_frames": [
+        107
+      ],
+      "generated_seconds": 4.458,
+      "route": "reference_images",
+      "status": "NOT_SUBMITTED_TIMING_AND_INPUTS_UNVERIFIED",
+      "visual_prompt": "真人实拍写实，唐宋之际中国北方小城市井，清晨冬雪，冷调低饱和，自然晨光，旧棉麻木纸材质。人物外貌、服装与参考图一致，横版16:9。\n地点/机位/景别：韩家大门外清晨飘雪，正面全景微推。\n人物：无主体人物（至多两人小背影入画下缘）。\n主要动作与可见结果：白幡被风带起，一下一下扫过石狮子嘴。\n出镜状态：两人已入门（不拍开门，直接切）。\n轴线/视线：无人物视线。",
+      "audio_policy": "丢弃H3原生音轨，使用已验收的独立后期声音；本轮声音未放行",
+      "segments": [
+        {
+          "part": 1,
+          "frames": 107,
+          "generated_seconds": 4.458333,
+          "planned_cut_seconds": 4,
+          "conditioning": "reference_images",
+          "prompt_rule": "按本镜入画状态开始；实际图片条件输入必需",
+          "submit_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "C001-E01-S05",
+      "planned_start_seconds": 23,
+      "edit_seconds": 6,
+      "width": 512,
+      "height": 288,
+      "fps": 24,
+      "steps": 8,
+      "segment_frames": [
+        124,
+        22
+      ],
+      "generated_seconds": 6.083,
+      "route": "first_frame",
+      "status": "NOT_SUBMITTED_TIMING_AND_INPUTS_UNVERIFIED",
+      "visual_prompt": "真人实拍写实，唐宋之际中国北方小城市井，清晨冬雪，冷调低饱和，自然晨光，旧棉麻木纸材质。人物外貌、服装与参考图一致，横版16:9。\n地点/机位/景别：韩家后院灵堂（纸活修订图作空间基底），视平线全景。\n人物：江砚、老周婆由画右入画走向供桌；韩家孝子跪位在画右背影（不露正脸）。\n主要动作与可见结果：老周婆推江砚后背一把，D6 同时落。\n入镜/出镜状态：入灵堂→江砚停在牌位前打量席子、供桌、牌位。\n轴线/视线：孝子在画右，江砚画左入位。",
+      "audio_policy": "丢弃H3原生音轨，使用已验收的独立后期声音；本轮声音未放行",
+      "segments": [
+        {
+          "part": 1,
+          "frames": 124,
+          "generated_seconds": 5.166667,
+          "planned_cut_seconds": 5.166667,
+          "conditioning": "first_frame",
+          "prompt_rule": "按本镜入画状态开始；实际图片条件输入必需",
+          "submit_enabled": false
+        },
+        {
+          "part": 2,
+          "frames": 22,
+          "generated_seconds": 0.916667,
+          "planned_cut_seconds": 0.833333,
+          "conditioning": "previous_segment_tail_frame_only",
+          "prompt_rule": "单个连续机位；先核对实际末帧状态再细化动作，不重演已完成的进门/起身/跪下动作",
+          "submit_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "C001-E01-S06",
+      "planned_start_seconds": 29,
+      "edit_seconds": 4,
+      "width": 512,
+      "height": 288,
+      "fps": 24,
+      "steps": 8,
+      "segment_frames": [
+        107
+      ],
+      "generated_seconds": 4.458,
+      "route": "reference_images",
+      "status": "NOT_SUBMITTED_TIMING_AND_INPUTS_UNVERIFIED",
+      "visual_prompt": "真人实拍写实，唐宋之际中国北方小城市井，清晨冬雪，冷调低饱和，自然晨光，旧棉麻木纸材质。人物外貌、服装与参考图一致，横版16:9。\n地点/机位/景别：灵堂近景双人构图：江砚画左侧脸，孝子画右虚焦跪位。\n人物：江砚眼瞟右（瞟孝子方向），压低声；孝子一动不动。\n主要动作与可见结果：眼瞟+低声；不拍正脸长句口型。\n出镜状态：收回视线。",
+      "audio_policy": "丢弃H3原生音轨，使用已验收的独立后期声音；本轮声音未放行",
+      "segments": [
+        {
+          "part": 1,
+          "frames": 107,
+          "generated_seconds": 4.458333,
+          "planned_cut_seconds": 4,
+          "conditioning": "reference_images",
+          "prompt_rule": "按本镜入画状态开始；实际图片条件输入必需",
+          "submit_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "C001-E01-S07",
+      "planned_start_seconds": 33,
+      "edit_seconds": 5,
+      "width": 512,
+      "height": 288,
+      "fps": 24,
+      "steps": 8,
+      "segment_frames": [
+        124
+      ],
+      "generated_seconds": 5.167,
+      "route": "reference_images",
+      "status": "NOT_SUBMITTED_TIMING_AND_INPUTS_UNVERIFIED",
+      "visual_prompt": "真人实拍写实，唐宋之际中国北方小城市井，清晨冬雪，冷调低饱和，自然晨光，旧棉麻木纸材质。人物外貌、服装与参考图一致，横版16:9。\n地点/机位/景别：背侧机位近景：老周婆半背对机，凑近江砚耳侧；不拍正面唇形。\n人物：老周婆低语（几不可闻）；江砚在画左侧后。\n主要动作与可见结果：低声交代完，抬下巴示意牌位。\n出镜状态：退开半步示意就位。",
+      "audio_policy": "丢弃H3原生音轨，使用已验收的独立后期声音；本轮声音未放行",
+      "segments": [
+        {
+          "part": 1,
+          "frames": 124,
+          "generated_seconds": 5.166667,
+          "planned_cut_seconds": 5,
+          "conditioning": "reference_images",
+          "prompt_rule": "按本镜入画状态开始；实际图片条件输入必需",
+          "submit_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "C001-E01-S08",
+      "planned_start_seconds": 38,
+      "edit_seconds": 6,
+      "width": 512,
+      "height": 288,
+      "fps": 24,
+      "steps": 8,
+      "segment_frames": [
+        124,
+        22
+      ],
+      "generated_seconds": 6.083,
+      "route": "reference_images",
+      "status": "NOT_SUBMITTED_TIMING_AND_INPUTS_UNVERIFIED",
+      "visual_prompt": "真人实拍写实，唐宋之际中国北方小城市井，清晨冬雪，冷调低饱和，自然晨光，旧棉麻木纸材质。人物外貌、服装与参考图一致，横版16:9。\n地点/机位/景别：江砚侧后中景（画左），供桌在深前景，孝子画右背影。\n人物：江砚跪位，膝压席边角、席底干草扎膝；老周婆在其侧后。\n主要动作与可见结果：C1 试声「呜」失败（低头侧后发声，不拍正脸口型）；老周婆手帕往腰上一塞、闭眼等第二声。\n出镜状态：江砚闭目蓄气，喉头一动（换气）。",
+      "audio_policy": "丢弃H3原生音轨，使用已验收的独立后期声音；本轮声音未放行",
+      "segments": [
+        {
+          "part": 1,
+          "frames": 124,
+          "generated_seconds": 5.166667,
+          "planned_cut_seconds": 5.166667,
+          "conditioning": "reference_images",
+          "prompt_rule": "按本镜入画状态开始；实际图片条件输入必需",
+          "submit_enabled": false
+        },
+        {
+          "part": 2,
+          "frames": 22,
+          "generated_seconds": 0.916667,
+          "planned_cut_seconds": 0.833333,
+          "conditioning": "previous_segment_tail_frame_only",
+          "prompt_rule": "单个连续机位；先核对实际末帧状态再细化动作，不重演已完成的进门/起身/跪下动作",
+          "submit_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "C001-E01-S09",
+      "planned_start_seconds": 44,
+      "edit_seconds": 9,
+      "width": 512,
+      "height": 288,
+      "fps": 24,
+      "steps": 8,
+      "segment_frames": [
+        124,
+        107
+      ],
+      "generated_seconds": 9.625,
+      "route": "reference_images",
+      "status": "NOT_SUBMITTED_TIMING_AND_INPUTS_UNVERIFIED",
+      "visual_prompt": "真人实拍写实，唐宋之际中国北方小城市井，清晨冬雪，冷调低饱和，自然晨光，旧棉麻木纸材质。人物外貌、服装与参考图一致，横版16:9。\n地点/机位/景别：江砚低头侧后中近景，一手背掩面（v2 修正：不用正脸长句）。\n人物：换气后第二声起哭，W1 词段起句。\n主要动作与可见结果：肩背随哭腔起伏，手背掩面；W1 词声以「画内低头+画外延续」方式呈现。\n出镜状态：哭势立住。\n轴线/视线：画左，供桌逆光背景。",
+      "audio_policy": "丢弃H3原生音轨，使用已验收的独立后期声音；本轮声音未放行",
+      "segments": [
+        {
+          "part": 1,
+          "frames": 124,
+          "generated_seconds": 5.166667,
+          "planned_cut_seconds": 5.166667,
+          "conditioning": "reference_images",
+          "prompt_rule": "按本镜入画状态开始；实际图片条件输入必需",
+          "submit_enabled": false
+        },
+        {
+          "part": 2,
+          "frames": 107,
+          "generated_seconds": 4.458333,
+          "planned_cut_seconds": 3.833333,
+          "conditioning": "previous_segment_tail_frame_only",
+          "prompt_rule": "单个连续机位；先核对实际末帧状态再细化动作，不重演已完成的进门/起身/跪下动作",
+          "submit_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "C001-E01-S10a",
+      "planned_start_seconds": 53,
+      "edit_seconds": 8,
+      "width": 512,
+      "height": 288,
+      "fps": 24,
+      "steps": 8,
+      "segment_frames": [
+        124,
+        73
+      ],
+      "generated_seconds": 8.208,
+      "route": "reference_images",
+      "status": "NOT_SUBMITTED_TIMING_AND_INPUTS_UNVERIFIED",
+      "visual_prompt": "真人实拍写实，唐宋之际中国北方小城市井，清晨冬雪，冷调低饱和，自然晨光，旧棉麻木纸材质。人物外貌、服装与参考图一致，横版16:9。\n地点/机位/景别：灵堂纸活修订空间，全景缓移（供桌+一对纸人+一对纸马+纸屋纸鸡）。\n人物：无主体人物（江砚哭声画外延续）。\n主要动作与可见结果：机位缓移，香炉烟微摆。",
+      "audio_policy": "丢弃H3原生音轨，使用已验收的独立后期声音；本轮声音未放行",
+      "segments": [
+        {
+          "part": 1,
+          "frames": 124,
+          "generated_seconds": 5.166667,
+          "planned_cut_seconds": 5.166667,
+          "conditioning": "reference_images",
+          "prompt_rule": "按本镜入画状态开始；实际图片条件输入必需",
+          "submit_enabled": false
+        },
+        {
+          "part": 2,
+          "frames": 73,
+          "generated_seconds": 3.041667,
+          "planned_cut_seconds": 2.833333,
+          "conditioning": "previous_segment_tail_frame_only",
+          "prompt_rule": "单个连续机位；先核对实际末帧状态再细化动作，不重演已完成的进门/起身/跪下动作",
+          "submit_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "C001-E01-S10b",
+      "planned_start_seconds": 61,
+      "edit_seconds": 5,
+      "width": 512,
+      "height": 288,
+      "fps": 24,
+      "steps": 8,
+      "segment_frames": [
+        124
+      ],
+      "generated_seconds": 5.167,
+      "route": "reference_images",
+      "status": "NOT_SUBMITTED_TIMING_AND_INPUTS_UNVERIFIED",
+      "visual_prompt": "真人实拍写实，唐宋之际中国北方小城市井，清晨冬雪，冷调低饱和，自然晨光，旧棉麻木纸材质。人物外貌、服装与参考图一致，横版16:9。\n地点/机位/景别：韩家孝子跪位侧面中景（青衣白腰带，侧影/背影，不见脸）。\n人物：孝子肩线一动未动。",
+      "audio_policy": "丢弃H3原生音轨，使用已验收的独立后期声音；本轮声音未放行",
+      "segments": [
+        {
+          "part": 1,
+          "frames": 124,
+          "generated_seconds": 5.166667,
+          "planned_cut_seconds": 5,
+          "conditioning": "reference_images",
+          "prompt_rule": "按本镜入画状态开始；实际图片条件输入必需",
+          "submit_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "C001-E01-S10c",
+      "planned_start_seconds": 66,
+      "edit_seconds": 5,
+      "width": 512,
+      "height": 288,
+      "fps": 24,
+      "steps": 8,
+      "segment_frames": [
+        124
+      ],
+      "generated_seconds": 5.167,
+      "route": "reference_images",
+      "status": "NOT_SUBMITTED_TIMING_AND_INPUTS_UNVERIFIED",
+      "visual_prompt": "真人实拍写实，唐宋之际中国北方小城市井，清晨冬雪，冷调低饱和，自然晨光，旧棉麻木纸材质。人物外貌、服装与参考图一致，横版16:9。\n地点/机位/景别：老周婆近景→落回江砚后脑勺（同机位小摇，仍为一个连续机位）。\n人物：老周婆眼神收着盯江砚；末帧落在江砚后脑。",
+      "audio_policy": "丢弃H3原生音轨，使用已验收的独立后期声音；本轮声音未放行",
+      "segments": [
+        {
+          "part": 1,
+          "frames": 124,
+          "generated_seconds": 5.166667,
+          "planned_cut_seconds": 5,
+          "conditioning": "reference_images",
+          "prompt_rule": "按本镜入画状态开始；实际图片条件输入必需",
+          "submit_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "C001-E01-S11",
+      "planned_start_seconds": 71,
+      "edit_seconds": 10,
+      "width": 512,
+      "height": 288,
+      "fps": 24,
+      "steps": 8,
+      "segment_frames": [
+        124,
+        124
+      ],
+      "generated_seconds": 10.333,
+      "route": "reference_images",
+      "status": "NOT_SUBMITTED_TIMING_AND_INPUTS_UNVERIFIED",
+      "visual_prompt": "真人实拍写实，唐宋之际中国北方小城市井，清晨冬雪，冷调低饱和，自然晨光，旧棉麻木纸材质。人物外貌、服装与参考图一致，横版16:9。\n地点/机位/景别：江砚侧后/低头近景（v2 修正：走神戏不用正脸长句）。\n人物：江砚不抬头，眼角微移：先扫深左纸人→再扫深右纸马→落到纸屋脊纸鸡，眼神停住。\n主要动作与可见结果：哭声跑调散掉；老周婆从背后轻踢一下；江砚一僵，调子拉回，嗓子压出一点哑，哭声重新立住。\n出镜状态：哭声立住，眼收回来。",
+      "audio_policy": "丢弃H3原生音轨，使用已验收的独立后期声音；本轮声音未放行",
+      "segments": [
+        {
+          "part": 1,
+          "frames": 124,
+          "generated_seconds": 5.166667,
+          "planned_cut_seconds": 5.166667,
+          "conditioning": "reference_images",
+          "prompt_rule": "按本镜入画状态开始；实际图片条件输入必需",
+          "submit_enabled": false
+        },
+        {
+          "part": 2,
+          "frames": 124,
+          "generated_seconds": 5.166667,
+          "planned_cut_seconds": 4.833333,
+          "conditioning": "previous_segment_tail_frame_only",
+          "prompt_rule": "单个连续机位；先核对实际末帧状态再细化动作，不重演已完成的进门/起身/跪下动作",
+          "submit_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "C001-E01-S12",
+      "planned_start_seconds": 81,
+      "edit_seconds": 9,
+      "width": 512,
+      "height": 288,
+      "fps": 24,
+      "steps": 8,
+      "segment_frames": [
+        124,
+        107
+      ],
+      "generated_seconds": 9.625,
+      "route": "reference_images",
+      "status": "NOT_SUBMITTED_TIMING_AND_INPUTS_UNVERIFIED",
+      "visual_prompt": "真人实拍写实，唐宋之际中国北方小城市井，清晨冬雪，冷调低饱和，自然晨光，旧棉麻木纸材质。人物外貌、服装与参考图一致，横版16:9。\n地点/机位/景别：灵堂大半身：江砚画左低头侧后（C2 哭声），画右深处孝子背影。\n人物：江砚哭声立住（C2 ≈5 秒）。\n主要动作与可见结果：堂上一声抽气（C3 起），孝子以袖掩面闷哭、指缝漏声（画外起→背影内收）。\n出镜状态：孝子哭势渐起，江砚未抬头。",
+      "audio_policy": "丢弃H3原生音轨，使用已验收的独立后期声音；本轮声音未放行",
+      "segments": [
+        {
+          "part": 1,
+          "frames": 124,
+          "generated_seconds": 5.166667,
+          "planned_cut_seconds": 5.166667,
+          "conditioning": "reference_images",
+          "prompt_rule": "按本镜入画状态开始；实际图片条件输入必需",
+          "submit_enabled": false
+        },
+        {
+          "part": 2,
+          "frames": 107,
+          "generated_seconds": 4.458333,
+          "planned_cut_seconds": 3.833333,
+          "conditioning": "previous_segment_tail_frame_only",
+          "prompt_rule": "单个连续机位；先核对实际末帧状态再细化动作，不重演已完成的进门/起身/跪下动作",
+          "submit_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "C001-E01-S13a",
+      "planned_start_seconds": 90,
+      "edit_seconds": 5,
+      "width": 512,
+      "height": 288,
+      "fps": 24,
+      "steps": 8,
+      "segment_frames": [
+        124
+      ],
+      "generated_seconds": 5.167,
+      "route": "reference_images",
+      "status": "NOT_SUBMITTED_TIMING_AND_INPUTS_UNVERIFIED",
+      "visual_prompt": "真人实拍写实，唐宋之际中国北方小城市井，清晨冬雪，冷调低饱和，自然晨光，旧棉麻木纸材质。人物外貌、服装与参考图一致，横版16:9。\n地点/机位/景别：韩家孝子正面近景（现有图为红眼状态，恰为哭出后；仅红眼可依，湿袖细节无已出图依据，见待制输入）。\n人物：孝子眼睛红着，鼻涕下来，低头找袖口；「袖口湿了一片硬邦邦贴在腕子上」为原文动作描述，画面表现以动作+红眼为主，湿硬质感若缺参考后期补，不声称已齐。\n主要动作与可见结果：C3 尾在画内收，孝子低头。",
+      "audio_policy": "丢弃H3原生音轨，使用已验收的独立后期声音；本轮声音未放行",
+      "segments": [
+        {
+          "part": 1,
+          "frames": 124,
+          "generated_seconds": 5.166667,
+          "planned_cut_seconds": 5,
+          "conditioning": "reference_images",
+          "prompt_rule": "按本镜入画状态开始；实际图片条件输入必需",
+          "submit_enabled": false
+        }
+      ]
+    },
+    {
+      "id": "C001-E01-S13b",
+      "planned_start_seconds": 95,
+      "edit_seconds": 8,
+      "width": 512,
+      "height": 288,
+      "fps": 24,
+      "steps": 8,
+      "segment_frames": [
+        124,
+        73
+      ],
+      "generated_seconds": 8.208,
+      "route": "reference_images",
+      "status": "NOT_SUBMITTED_TIMING_AND_INPUTS_UNVERIFIED",
+      "visual_prompt": "真人实拍写实，唐宋之际中国北方小城市井，清晨冬雪，冷调低饱和，自然晨光，旧棉麻木纸材质。人物外貌、服装与参考图一致，横版16:9。\n地点/机位/景别：江砚正侧面近景（画左）。\n人物：江砚把眼睛抬起来一条缝，接 C4 半句哭声，接完停；喉头落定，眼里一点藏不住的得意。\n主要动作与可见结果：C4 收声；得意一眼。\n出镜状态：全片收在这一眼上，定格收。",
+      "audio_policy": "丢弃H3原生音轨，使用已验收的独立后期声音；本轮声音未放行",
+      "segments": [
+        {
+          "part": 1,
+          "frames": 124,
+          "generated_seconds": 5.166667,
+          "planned_cut_seconds": 5.166667,
+          "conditioning": "reference_images",
+          "prompt_rule": "按本镜入画状态开始；实际图片条件输入必需",
+          "submit_enabled": false
+        },
+        {
+          "part": 2,
+          "frames": 73,
+          "generated_seconds": 3.041667,
+          "planned_cut_seconds": 2.833333,
+          "conditioning": "previous_segment_tail_frame_only",
+          "prompt_rule": "单个连续机位；先核对实际末帧状态再细化动作，不重演已完成的进门/起身/跪下动作",
+          "submit_enabled": false
+        }
+      ]
+    }
+  ],
+  "blockers": [
+    "S05多人首帧尚未通过身份、服装与布局一致性检查",
+    "声音听感和逐句文本核对未通过",
+    "实际对白及哭声读时未锁定",
+    "室内窗纸形制待修",
+    "本地连续组与生产画幅内容画质未验收"
+  ],
+  "derived_references": [
+    {
+      "path": "D:\\_code\\_pastors\\ai-short-drama\\.doc\\小说\\山河无主\\assets\\cast\\江砚\\参考裁片\\背面_16x9_小云雀E01_v1.png",
+      "sha256": "07D9459ED1EA03FC1FA8313D0CE81E2071CD8633700BBE89C62A4C4FB4F21C35",
+      "processing": "按实际拼版边界裁出单人单视角，原比例居中补浅灰横版底；已检查无邻栏残片，不代表动作/姿态已生成"
+    },
+    {
+      "path": "D:\\_code\\_pastors\\ai-short-drama\\.doc\\小说\\山河无主\\assets\\cast\\江砚\\参考裁片\\侧面_16x9_小云雀E01_v1.png",
+      "sha256": "6659DFDB4A084D86B2C0F44E3AF97A5DD96218E06DBD0DFC047AAB256EB18D1B",
+      "processing": "按实际拼版边界裁出单人单视角，原比例居中补浅灰横版底；已检查无邻栏残片，不代表动作/姿态已生成"
+    },
+    {
+      "path": "D:\\_code\\_pastors\\ai-short-drama\\.doc\\小说\\山河无主\\assets\\cast\\江砚\\参考裁片\\面部_16x9_小云雀E01_v1.png",
+      "sha256": "0B7180E7FB48CF5E7DAD79FCFC07837B3C63206DB20917EA0B160E879DE5E862",
+      "processing": "按实际拼版边界裁出单人单视角，原比例居中补浅灰横版底；已检查无邻栏残片，不代表动作/姿态已生成"
+    },
+    {
+      "path": "D:\\_code\\_pastors\\ai-short-drama\\.doc\\小说\\山河无主\\assets\\cast\\江砚\\参考裁片\\正面_16x9_小云雀E01_v1.png",
+      "sha256": "119110AE0BF4263C59F63179B2AA7E6682029014F3801F2F886DEAF196C0F64F",
+      "processing": "按实际拼版边界裁出单人单视角，原比例居中补浅灰横版底；已检查无邻栏残片，不代表动作/姿态已生成"
+    },
+    {
+      "path": "D:\\_code\\_pastors\\ai-short-drama\\.doc\\小说\\山河无主\\assets\\cast\\老周婆\\参考裁片\\背面_16x9_小云雀E01_v1.png",
+      "sha256": "CC2128A294DEB72BB3DC34D01AE1B7FC03FB07E9B47D08518507FF6771E9A65B",
+      "processing": "按实际拼版边界裁出单人单视角，原比例居中补浅灰横版底；已检查无邻栏残片，不代表动作/姿态已生成"
+    },
+    {
+      "path": "D:\\_code\\_pastors\\ai-short-drama\\.doc\\小说\\山河无主\\assets\\cast\\老周婆\\参考裁片\\侧面_16x9_小云雀E01_v1.png",
+      "sha256": "83AF4A284FF9249AEEAAF20B4964D9A4F459DF7D2E3E478C0E84465EAC8A9A4F",
+      "processing": "按实际拼版边界裁出单人单视角，原比例居中补浅灰横版底；已检查无邻栏残片，不代表动作/姿态已生成"
+    },
+    {
+      "path": "D:\\_code\\_pastors\\ai-short-drama\\.doc\\小说\\山河无主\\assets\\cast\\老周婆\\参考裁片\\面部_16x9_小云雀E01_v1.png",
+      "sha256": "8AC4C6D41470E3014D5BABF3D48F63B2B5491016C36B76CD89F728588B2CFE49",
+      "processing": "按实际拼版边界裁出单人单视角，原比例居中补浅灰横版底；已检查无邻栏残片，不代表动作/姿态已生成"
+    },
+    {
+      "path": "D:\\_code\\_pastors\\ai-short-drama\\.doc\\小说\\山河无主\\assets\\cast\\老周婆\\参考裁片\\正面_16x9_小云雀E01_v1.png",
+      "sha256": "C320D4ED3F45588A3D6AB7ABB2D4DA488E02137FD950CCBF14A7C4F45ACDF4F3",
+      "processing": "按实际拼版边界裁出单人单视角，原比例居中补浅灰横版底；已检查无邻栏残片，不代表动作/姿态已生成"
+    },
+    {
+      "path": "D:\\_code\\_pastors\\ai-short-drama\\.doc\\小说\\山河无主\\assets\\cast\\韩家孝子\\参考裁片\\背面_16x9_小云雀E01_v1.png",
+      "sha256": "E76B32B1307D417F1C00494B6358C391FFDFECCA74C23CFBFDDC886AB8A2873B",
+      "processing": "按实际拼版边界裁出单人单视角，原比例居中补浅灰横版底；已检查无邻栏残片，不代表动作/姿态已生成"
+    },
+    {
+      "path": "D:\\_code\\_pastors\\ai-short-drama\\.doc\\小说\\山河无主\\assets\\cast\\韩家孝子\\参考裁片\\侧面_16x9_小云雀E01_v1.png",
+      "sha256": "4D791C57AA58D733D38E0A0DFDD5F843933904DC25ECC71C3903B6D766251A47",
+      "processing": "按实际拼版边界裁出单人单视角，原比例居中补浅灰横版底；已检查无邻栏残片，不代表动作/姿态已生成"
+    },
+    {
+      "path": "D:\\_code\\_pastors\\ai-short-drama\\.doc\\小说\\山河无主\\assets\\cast\\韩家孝子\\参考裁片\\面部_16x9_小云雀E01_v1.png",
+      "sha256": "3BA3E851229DFDE1F2BE74652328C37C1A3ACD82CFA743090695943517DB2F03",
+      "processing": "按实际拼版边界裁出单人单视角，原比例居中补浅灰横版底；已检查无邻栏残片，不代表动作/姿态已生成"
+    },
+    {
+      "path": "D:\\_code\\_pastors\\ai-short-drama\\.doc\\小说\\山河无主\\assets\\cast\\韩家孝子\\参考裁片\\正面_16x9_小云雀E01_v1.png",
+      "sha256": "9D133763D4283E4AB657E251C7D26F4FEF7E800C05014B3C99EEFDF510AA8832",
+      "processing": "按实际拼版边界裁出单人单视角，原比例居中补浅灰横版底；已检查无邻栏残片，不代表动作/姿态已生成"
+    }
+  ],
+  "generated_seconds": 107.208333,
+  "image_model_verified": {
+    "source": "小云雀本轮S05图节点及生成回执回读",
+    "model_key": "anycook_1_standard",
+    "display_name": "Anycook标准版"
+  },
+  "first_frame_trial": {
+    "final_width": 2732,
+    "attempts": 3,
+    "status": "REJECTED_IDENTITY_COSTUME_AND_LAYOUT_DRIFT",
+    "final_height": 1535,
+    "shot": "C001-E01-S05",
+    "notes": "最终输出横版且无重复主角，但老周婆年龄观感、服装与纸活形态未保持；不作视频首帧"
+  }
+}

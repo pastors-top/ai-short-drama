@@ -1,0 +1,1 @@
+CREATE TABLE rw_chapters (reference_id UUID NOT NULL REFERENCES rw_references(id), chapter_index INT NOT NULL, title TEXT NOT NULL, start_offset INT NOT NULL, end_offset INT NOT NULL, PRIMARY KEY(reference_id,chapter_index));

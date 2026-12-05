@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "model_root": ".models",
+  "disabled_image_families": [
+    "sd15"
+  ],
+  "video": {
+    "family": "minimax_h3",
+    "checkpoint": "diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+    "text_encoder": "text_encoders/qwen3vl_32b_heretic_minimax_h3_nvfp4.safetensors",
+    "video_vae": "vae/minimax_h3_video_vae_int8_convrot.safetensors",
+    "audio_vae": "vae/minimax_h3_audio_vae_fp32.safetensors",
+    "runtime": "native_h3",
+    "python_path": "/opt/h3/bin/python",
+    "runtime_status": "NATIVE_READY",
+    "runtime_limits": {
+      "max_frames": 124,
+      "max_pixels": 878592,
+      "max_pixel_frames": 19329024
+    }
+  },
+  "tts": {
+    "engine": "ming",
+    "weights": ".models/tts/Ming-3.0-tts-0.5B/weights",
+    "python": "/opt/ming/bin/python",
+    "runner": ".models/tts/Ming-3.0-tts-0.5B/runtime/run_infer.py",
+    "style": "性别: 男童.\n\n音高: 中音.\n\n语速: 节奏明快.\n\n音量: 声音清晰.\n\n年龄: 十二岁.\n\n清晰度: 吐字清晰.\n\n流畅度: 表达流利.\n\n口音: 标准普通话.\n\n音色质感: 清亮偏薄略带沙，不尖细.\n\n情绪: 平静中带一点机灵.\n\n语调: 句尾轻轻上扬.\n\n性格: 机灵、倔强、不外露.",
+    "seed": 1895,
+    "temperature": 0.0,
+    "post": {
+      "notch": true,
+      "lowpass": false
+    }
+  },
+  "sfx": {
+    "engine": "mmaudio",
+    "variant": "large_44k_v2",
+    "python": "/opt/sfx/bin/python",
+    "runner": "workers/local-worker/sfx_infer.py",
+    "weights_dir": ".models/sfx/MMAudio/weights",
+    "ext_weights_dir": ".models/sfx/MMAudio/ext_weights",
+    "hf_cache": ".models/sfx/MMAudio/hf-cache",
+    "sample_rate": 44100,
+    "default_steps": 25,
+    "variants": {
+      "small_44k": {"weights": "mmaudio_small_44k.pth", "vae": "v1-44.pth", "synchformer": "synchformer_state_dict.pth"},
+      "large_44k_v2": {"weights": "mmaudio_large_44k_v2.pth", "vae": "v1-44.pth", "synchformer": "synchformer_state_dict.pth"}
+    }
+  }
+}

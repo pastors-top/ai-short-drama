@@ -1,0 +1,157 @@
+/*
+ * bento.css · Bento 12 列栅格与卡片密度（视觉基线已冻结）
+ * 依赖 tokens.css 的变量；本文件不写死颜色 / 字号 / 间距字面量。
+ */
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--space-4);
+  align-items: start;
+  max-width: var(--content-max-width);
+  margin-inline: auto;
+  padding: var(--space-6);
+  box-sizing: border-box;
+}
+
+/* 密度断点 · 窄屏全部塌成单列，避免高密度信息被压碎 */
+@media (max-width: 64rem) {
+  .bento-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: var(--space-3);
+    padding: var(--space-4);
+  }
+}
+
+@media (max-width: 40rem) {
+  .bento-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3);
+    padding: var(--space-3);
+  }
+}
+
+/* 卡片基类 */
+.bento-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: var(--shadow-card);
+  box-sizing: border-box;
+}
+
+/* 大卡 · 跨 6 列，圆角 16px */
+.bento-card--lg {
+  grid-column: span 6;
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  gap: var(--space-3);
+}
+
+/* 中卡 · 跨 4 列，圆角 12px */
+.bento-card--md {
+  grid-column: span 4;
+  border-radius: var(--radius-md);
+}
+
+/* 小格 · 跨 3 列，圆角 8px */
+.bento-card--sm {
+  grid-column: span 3;
+  border-radius: var(--radius-sm);
+  padding: var(--space-3);
+}
+
+@media (max-width: 64rem) {
+  .bento-card--lg {
+    grid-column: span 6;
+  }
+
+  .bento-card--md {
+    grid-column: span 3;
+  }
+
+  .bento-card--sm {
+    grid-column: span 3;
+  }
+}
+
+@media (max-width: 40rem) {
+  .bento-card--lg,
+  .bento-card--md,
+  .bento-card--sm {
+    grid-column: span 1;
+  }
+}
+
+/* 卡片内文本角色 · 只取 tokens 字号 */
+.bento-card__title {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--font-size-300);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+  color: var(--color-text);
+}
+
+.bento-card__meta {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--font-size-100);
+  line-height: var(--line-height-ui);
+  color: var(--color-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.bento-card__body {
+  margin: 0;
+  font-family: var(--font-longform);
+  font-size: var(--font-size-200);
+  line-height: var(--line-height-longform);
+  color: var(--color-text);
+}
+
+/* 状态标记 · 语义色走 tokens 的 color-mix() 派生值 */
+.bento-card__status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding-block: var(--space-1);
+  padding-inline: var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-100);
+  line-height: var(--line-height-tight);
+  color: var(--color-text-muted);
+  transition: color var(--motion-duration-fast) var(--motion-ease),
+    border-color var(--motion-duration-fast) var(--motion-ease),
+    background-color var(--motion-duration-fast) var(--motion-ease);
+}
+
+.bento-card[data-state="loading"] .bento-card__status {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+}
+
+.bento-card[data-state="empty"] .bento-card__status {
+  border-color: var(--color-border-strong);
+  color: var(--color-text-subtle);
+}
+
+.bento-card[data-state="error"] .bento-card__status {
+  border-color: var(--color-danger-border);
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+}
+
+.bento-card[data-state="success"] .bento-card__status {
+  border-color: var(--color-success-border);
+  background: var(--color-success-soft);
+  color: var(--color-success);
+}

@@ -1,0 +1,10 @@
+{
+  "edge": {
+    "id": "edge-14523743486732-14571869233676",
+    "type": "reference",
+    "source": "14523743486732",
+    "target": "14571869233676",
+    "sourceHandle": "right",
+    "targetHandle": "left"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "type": "design",
+  "designSystems": [],
+  "primaryDesignSystem": null,
+  "assets": {
+    "小说到剧本工作台": {
+      "versions": [
+        {
+          "path": "index.html",
+          "createdAt": "2026-11-13T05:41:43.979Z",
+          "status": "needs-review",
+          "subtitle": "浅色阅读工作台 · 两种模式 · 章节解析与四阶段衔接",
+          "viewport": {
+            "width": 1440,
+            "height": 960
+          }
+        }
+      ]
+    },
+    "页面与交互流程说明": {
+      "versions": [
+        {
+          "path": "flow.html",
+          "createdAt": "2026-11-13T05:41:44.062Z",
+          "status": "needs-review"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-11-13T05:41:43.981Z",
+  "updatedAt": "2026-11-13T05:48:14.719Z"
+}

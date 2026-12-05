@@ -1,0 +1,9 @@
+{"intent":"创建角色节点","dryRun":false,
+ "mutations":[{"kind":"create_biz_node","nodeKind":"role","initialData":{
+   "nodeName":"江砚","order":1,"createType":"user_created",
+   "useContext":"山河无主 卷一 纸马","episodes":["E01"],
+   "basicInfo":{"name":"江砚","appearanceName":"基础形象·冬装","stageTag":"卷一",
+     "label":"主角","isMainCharacter":true,"isMainImage":true,
+     "referName":"江砚","unpromptable":false,"alias":["小砚"],
+     "description":"极瘦、肩窄、微驼；长脸、颧骨略高、下颌线清、皮肤偏黄有日晒斑；淡一字眉，眉心一道断痕；细长眼、眼白微黄、看人不眨眼；鼻梁直、鼻头圆；唇薄；黑粗硬发，麻绳束在脑后，耳前散几根；粗麻深灰短褂、补丁三层、袖口磨破、鞋露脚趾；腰间布褡裢装剪子、浆糊、竹篾；指长、指甲短、右手食指旧疤、左手背浅色旧伤、指节偏粗、冬天手背冻疮裂口、手上常有浆糊白痕；颈上一根黑绳，玉坠塞在衣领里。",
+     "biography":"安平城纸扎铺学徒，跟着养父陈九糊纸马、跑义庄；寡言，惯于低头看人，手上常年一层浆糊。卷一替韩家办丧事时开始接触这城里的账与人。"}}}]}

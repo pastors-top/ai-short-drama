@@ -1,0 +1,5 @@
+# Explicit LAN access; merge with docker-compose.yml to retain loopback access.
+services:
+  postgres:
+    ports:
+      - "${POSTGRES_LAN_ADDRESS:?set the server LAN address}:15433:5432"

@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-short-drama.local/schemas/task_envelope.schema.json",
+  "title": "UnifiedTaskEnvelope",
+  "description": "平台统一 AI 任务外壳（来源：规范 §7.2）。请求头另需 Idempotency-Key，Content-Type: application/json。",
+  "$comment": "供应商原始请求体不得直接暴露为公共 API；模型专属参数由 capability schema 校验",
+  "type": "object",
+  "required": [
+    "project_id",
+    "task_type",
+    "capability",
+    "model_requirement",
+    "input_assets",
+    "prompt",
+    "execution_policy"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "capability": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model_requirement": {
+      "type": "object",
+      "required": [
+        "model_family",
+        "resolution",
+        "duration_seconds"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "model_family": {
+          "type": "string",
+          "minLength": 1
+        },
+        "resolution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "duration_seconds": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "input_assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "asset_id",
+          "role"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "asset_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "role": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "prompt": {
+      "type": "object",
+      "required": [
+        "language",
+        "text",
+        "version_id"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "language": {
+          "const": "zh-CN"
+        },
+        "text": {
+          "type": "string"
+        },
+        "version_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "execution_policy": {
+      "type": "object",
+      "required": [
+        "mode"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "const": "local_only"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-short-drama.local/schemas/worker_messages.schema.json",
+  "title": "WorkerMessages",
+  "description": "Worker 与平台之间的消息字段契约（来源：规范 §8.2 / §8.3）。",
+  "$comment": "同一 task_id + attempt 不得产生多个正式结果；上传先临时对象后登记。 Worker 只能读取被分配任务和输入资产，不持有平台数据库凭证。 任务真相保存在数据库，Redis / RabbitMQ 只做缓存与异步。",
+  "type": "object",
+  "required": [
+    "registration",
+    "heartbeat",
+    "lease",
+    "progress",
+    "result"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "registration": {
+      "type": "object",
+      "required": [
+        "worker_version",
+        "os",
+        "cpu",
+        "ram",
+        "gpu",
+        "vram",
+        "driver",
+        "runtime",
+        "capabilities"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "worker_version": {
+          "type": "string"
+        },
+        "os": {
+          "type": "string"
+        },
+        "cpu": {
+          "type": "string"
+        },
+        "ram": {
+          "type": "number"
+        },
+        "gpu": {
+          "type": "string"
+        },
+        "vram": {
+          "type": "number"
+        },
+        "driver": {
+          "type": "string"
+        },
+        "runtime": {
+          "type": "string"
+        },
+        "capabilities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "heartbeat": {
+      "type": "object",
+      "required": [
+        "status",
+        "load",
+        "vram_used",
+        "current_task",
+        "disk_free"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "type": "string"
+        },
+        "load": {
+          "type": "number"
+        },
+        "vram_used": {
+          "type": "number"
+        },
+        "current_task": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "disk_free": {
+          "type": "number"
+        }
+      }
+    },
+    "lease": {
+      "type": "object",
+      "required": [
+        "task_id",
+        "attempt",
+        "lease_expiry",
+        "execution_policy",
+        "cancel_token"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "task_id": {
+          "type": "string"
+        },
+        "attempt": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "lease_expiry": {
+          "type": "string"
+        },
+        "execution_policy": {
+          "type": "object"
+        },
+        "cancel_token": {
+          "type": "string"
+        }
+      }
+    },
+    "progress": {
+      "type": "object",
+      "required": [
+        "stage",
+        "percent",
+        "log_ref",
+        "eta"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "stage": {
+          "type": "string"
+        },
+        "percent": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "log_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "eta": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    },
+    "result": {
+      "type": "object",
+      "required": [
+        "object_key",
+        "sha256",
+        "size_bytes",
+        "media_props",
+        "model_version",
+        "params",
+        "actual_cost"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "object_key": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string"
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "media_props": {
+          "type": "object"
+        },
+        "model_version": {
+          "type": "string"
+        },
+        "params": {
+          "type": "object"
+        },
+        "actual_cost": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

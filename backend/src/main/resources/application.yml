@@ -1,0 +1,23 @@
+server:
+  port: 18080
+
+spring:
+  config:
+    import: optional:file:./backend/.env.properties,optional:file:./.env.properties
+  servlet:
+    multipart:
+      max-file-size: 32MB
+      max-request-size: 33MB
+  datasource:
+    url: jdbc:postgresql://192.168.95.100:15433/postgres
+    username: postgres
+    password: ${POSTGRES_PASSWORD}
+    hikari:
+      connection-timeout: 10000
+      validation-timeout: 3000
+      initialization-fail-timeout: 10000
+      data-source-properties:
+        connectTimeout: 5
+  flyway:
+    enabled: true
+    locations: classpath:db/migration

@@ -1,0 +1,66 @@
+# Local credentials and environment overrides
+.env
+.env.*
+.env.properties
+.env.properties.*
+!.env.example
+!.env.*.example
+!.env.properties.example
+!.env.properties.*.example
+
+# Frontend dependencies and build output
+node_modules/
+/frontend/dist/
+*.tsbuildinfo
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Maven build output
+target/
+
+# Python environments, bytecode and tool caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local model weights and generated production assets
+/.models/
+/storage/.video-staging/
+/storage/assets/
+/storage/videos/
+/storage/validation/
+/storage/archive/llm-artifacts/
+# Keep the model registry and archived source available to Git.
+/storage/models/*
+!/storage/models/registry.json
+
+# Separately managed checkouts and local reference novels
+/third-party/LatentSync/
+/.codebuddy/skills/ai-recall/
+/.doc/小说/_参考小说/
+
+# Local work files, editor state and conversation history
+/.temp/
+/.idea/
+/.vscode/
+/.specstory/
+/.codebuddy/teams/
+*.log
+*.pid
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini

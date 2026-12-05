@@ -1,0 +1,35 @@
+{
+  "intent": "创建角色节点：江砚（卷一·冬装）",
+  "dryRun": false,
+  "mutations": [
+    {
+      "kind": "create_biz_node",
+      "nodeKind": "role",
+      "initialData": {
+        "nodeName": "江砚",
+        "order": 1,
+        "createType": "user_created",
+        "useContext": "短剧《山河无主》卷一 纸马 · 第一章 一场丧事",
+        "episodes": ["E01"],
+        "basicInfo": {
+          "name": "江砚",
+          "appearanceName": "冬装·国漫3D渲染风",
+          "stageTag": "卷一 纸马",
+          "label": "主角",
+          "isMainCharacter": true,
+          "isMainImage": true,
+          "referName": "江砚",
+          "unpromptable": false,
+          "alias": ["砚台"],
+          "description": "十二岁，纸扎铺学徒。极瘦、肩窄、脊背微驼；长脸，颧骨略高，下颌线清楚，皮肤偏黄有日晒斑；淡而平直的一字眉，眉心正中一道浅色断痕；细长眼，眼白微黄，看人不眨眼；鼻梁挺直，鼻头圆润，唇薄；黑粗硬发用麻绳束在脑后，额前与耳前散几根碎发；粗麻深灰短褂，补丁三层，袖口磨破，草鞋露出脚趾；腰间旧布褡裢装剪子、浆糊与竹篾；指长甲短，右手食指一道旧疤，左手手背一片浅色旧伤，指节粗，关节缝里有干了的浆糊白痕；颈上一根黑绳，玉坠收在衣领里不取出。",
+          "biography": "安平城纸扎匠陈九的养子，随娘姓江。三年前河堤决口，养父死在堤上，他在死人堆里翻到第七具才找到人，抠出半张领银单。第一章替韩家哭丧，哭错了辈分反而哭对，主家管事认得他爹。"
+        },
+        "appearanceInfo": {
+          "imageSource": 2,
+          "pippitAssetId": "14522893321484",
+          "description": "全身正视立绘，国漫3D渲染风：青玉色薄雾背景、暖金色光斑、柔和轮廓光；深灰粗麻补丁短褂、裤脚卷起、草鞋露趾、腰间挂褡裢与竹篾。"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+/* All story material below is synthetic sample content, not a real model response. */
+const SAMPLE_TITLES=['归港','无人认领的信','旧钟楼','雨中的访客','账本缺页','最后一班渡船','暗房','风暴将至','沉默的证人','潮水退去之后','没有寄出的信','灯塔里的名字','码头夜行','失踪的领航员','第二封回信','雾里的灯','旧日合影','涨潮之前','海图背面','归途'];
+const VOLUMES=['雾起旧港','逆流追索','深海回声','潮汐尽头'];
+const CHAPTER_TEXT=[
+ '傍晚六点，雾漫过旧港的石阶。林晚收起伞，看见钟表铺的门缝里夹着一封信。信封上没有邮戳，只有父亲生前惯用的蓝色墨迹。她已经七年没有见过这样的字。',
+ '信里只有一句话：“涨潮前，去灯塔找一个不在名单上的名字。”她把信翻过来，背面是一枚褪色的船公司印章。那家公司，在父亲失踪的那年就关了门。',
+ '沈砚站在街对面的屋檐下，手里拿着旧港的地籍图。“灯塔上周就封了。”他说。林晚没有问他为什么知道自己要去哪里，只把信折好，放回外套内袋。',
+ '灯塔的守门人认出了印章。他没有开门，而是隔着铁栏递来一本值班记录。十二年前的那一页，值班人的名字被人用刀刮去了。纸张很薄，透着灯光，仍能辨认出最后一个“林”字。',
+ '“那天出海的不是你父亲。”守门人压低了声音。远处响起轮船的汽笛，盖住了他的后半句话。沈砚突然伸手关掉手电，楼梯上有人停住了脚步。',
+ '林晚把记录本合上，第一次意识到，自己寻找的也许不是一场海难的真相。雾中有人一直看着这座灯塔，而那封信，恰好把她带到了这里。'
+];
+function makeChapters(creative=false,count=120){return Array.from({length:count},(_,i)=>({id:i+1,title:creative?['末班信使','潮汐档案','被改写的航线','逆光之城','另一场告别','海的另一面'][i%6]+' · '+(Math.floor(i/6)+1):SAMPLE_TITLES[i%20]+(i>=20?' · '+(Math.floor(i/20)+1):''),volume:Math.min(3,Math.floor(i/30)),body:creative?CHAPTER_TEXT.map(p=>p.replaceAll('林晚','许遥').replaceAll('沈砚','陈屿').replaceAll('父亲','姐姐').replaceAll('灯塔','气象站')).join('\n\n'):CHAPTER_TEXT.join('\n\n'),status:i<80?'done':i===80?'failed':'unparsed',revision:1,analysisVersion:1,summary:'林晚收到指向旧灯塔的匿名信，与沈砚寻找失踪案线索。值班记录中的名字遭到刮除，守门人的证词让父亲失踪的原因出现新的疑点。',approved:i<80}));}
+function makeEpisodes(chapters){return Array.from({length:Math.ceil(chapters.length/5)},(_,i)=>({id:'ep-'+(i+1),title:['匿名来信','灯塔里的名字','缺席的证人','最后一班船','雾中的追踪','无人签收'][i%6]+'',sources:chapters.slice(i*5,i*5+5).map(c=>c.id),status:i<16?'confirmed':'draft',revision:1,goal:'林晚沿匿名信的指引调查旧港，确认父亲失踪与灯塔记录有关。',conflict:'守门人拒绝透露被抹去的名字；沈砚隐瞒了他提前到访灯塔的原因。',beats:'开场：钟表铺收到没有邮戳的信。\n推进：两人带着印章前往封闭的灯塔。\n转折：值班记录被人刮去名字，旧案证词出现矛盾。\n结尾：楼梯上传来脚步声，守门人突然改口。',hook:'“那天出海的不是你父亲。”灯光熄灭，楼梯上有人。',scriptStatus:i<3?'confirmed':i<6?'candidate':'empty',scriptRevision:1,script:'',history:[]}));}
+function makeProject(mode='original'){const chapters=makeChapters(mode==='creative');return{mode,title:mode==='original'?'雾港来信':'潮汐档案',fileName:'雾港来信_全本.txt',chapters,episodes:makeEpisodes(chapters),bible:{status:'confirmed',version:3,scope:80,background:'沿海小城雾港，旧船运业衰落后的当代。旧港、钟表铺与灯塔构成主要活动空间。潮汐影响通行与调查时间，故事遵守现实世界规则。',premise:'修表师林晚收到一封匿名信，回到父亲失踪的旧港。她与调查员沈砚追查被抹去的值班记录，逐渐发现一场被当作海难的集体隐瞒。',characters:'林晚｜修表师，28岁。寻找父亲失踪的真相。善于观察细节，不轻易相信口头承诺。\n沈砚｜调查员，31岁。掌握旧案资料，却隐瞒自己与当年船公司的联系。\n周伯｜灯塔守门人。知道值班记录被修改的原因。',rules:'时间：主要故事发生在七天内。\n叙事：以林晚的视角推进，回忆须有明确触发。\n边界：原文未说明的事实标为待核实，不擅自补成设定。'},reference:makeChapters(false),creativeReady:false,brief:'保留海港悬疑氛围和寻找亲人的情感主题。改为气象记录员许遥寻找失踪姐姐，以被修改的气象档案展开全新故事。人物、事件和结局重新创作。',tasks:[]};}
+function scriptText(ep,p){let name=p.mode==='creative'?'许遥':'林晚',partner=p.mode==='creative'?'陈屿':'沈砚';return `第 ${p.episodes.indexOf(ep)+1} 集 · ${ep.title}\n\n场 01　旧港钟表铺　内 / 傍晚\n人物：${name}\n\n雨声沿着窗框落下来。${name}关掉工作灯，弯腰拾起门缝中的信。她看见熟悉的笔迹，手停在半空。\n\n${name}（低声）\n这不可能。\n\n特写：信纸上只有一句话——涨潮前，去灯塔找一个不在名单上的名字。\n\n场 02　灯塔入口　外 / 夜\n人物：${name}、${partner}、周伯\n\n手电的光扫过生锈的铁栏。周伯从门后递出一本记录本，却始终避开${name}的目光。\n\n${partner}\n十二年前，值班的人是谁？\n\n周伯（压低声音）\n那天出海的不是你要找的人。\n\n楼梯上传来脚步声。${partner}关掉手电，${name}攥紧了那封信。\n\n切黑。`;}
