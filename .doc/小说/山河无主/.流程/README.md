@@ -17,6 +17,7 @@
 | `D:\_code\_pastors\ai-short-drama\.doc\小说\山河无主\.流程\06-命名落盘与版本.md` | 目录结构、命名、版本递增 |
 | `D:\_code\_pastors\ai-short-drama\.doc\小说\山河无主\.流程\07-正文审计流程.md` | 正文写完之后、进剧本之前的只读审计：八项判据、三档结论、闸口 |
 | `WP-10-S04白幡动作控制专项验证.md` | S04 白幡风动、扫过石狮嘴、回摆的 ComfyUI 条件控制与动作兑现专项验证；实验方案，不替代正式 03 流程 |
+| `WP-11-Qwen-Image本地生图与资产编辑验证包.md` | Qwen-Image-2512 文生图、Qwen-Image-Edit-2511 资产编辑、ModelScope 下载、8GB 显存运行与《山河无主》图片验收专项验证；实验方案，不替代正式 02 流程 |
 | [小云雀工作流](小云雀工作流.md) | 按章试写、按集改编、分镜图交本地 H3 和 CLI 取件 |
 
 写法规定在 `D:\_code\_pastors\ai-short-drama\.doc\小说\山河无主\15-提示词写作规定.md`，画面规格在 `D:\_code\_pastors\ai-short-drama\.doc\小说\山河无主\09-视觉风格设计.md`。
