@@ -1,0 +1,62 @@
+[
+  {
+    "file": "qwen_image_2512_fp8_e4m3fn.safetensors",
+    "comfy_dir": "models/diffusion_models",
+    "bytes": 20430679144,
+    "sha256_local": "5dc80554d5d83390046a2f4a94ece06afb7700bf7b0aaf8bde9769793875876b",
+    "sha256_registry": "5dc80554d5d83390046a2f4a94ece06afb7700bf7b0aaf8bde9769793875876b",
+    "match": true,
+    "repo": "Comfy-Org/Qwen-Image_ComfyUI",
+    "repo_path": "split_files/diffusion_models/qwen_image_2512_fp8_e4m3fn.safetensors",
+    "revision": "1aa820614e18946df5eafe61d4ede2a34b18f37a",
+    "precision": "FP8 E4M3FN",
+    "license": "apache-2.0",
+    "download_date": "2026-12-05",
+    "tool": "modelscope CLI (Python312 site-packages)"
+  },
+  {
+    "file": "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+    "comfy_dir": "models/text_encoders",
+    "bytes": 9384670680,
+    "sha256_local": "cb5636d852a0ea6a9075ab1bef496c0db7aef13c02350571e388aea959c5c0b4",
+    "sha256_registry": "cb5636d852a0ea6a9075ab1bef496c0db7aef13c02350571e388aea959c5c0b4",
+    "match": true,
+    "repo": "Comfy-Org/Qwen-Image_ComfyUI",
+    "repo_path": "split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors",
+    "revision": "1aa820614e18946df5eafe61d4ede2a34b18f37a",
+    "precision": "FP8 scaled",
+    "license": "apache-2.0",
+    "download_date": "2026-12-05",
+    "tool": "modelscope CLI (Python312 site-packages)"
+  },
+  {
+    "file": "qwen_image_vae.safetensors",
+    "comfy_dir": "models/vae",
+    "bytes": 253806246,
+    "sha256_local": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+    "sha256_registry": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+    "match": true,
+    "repo": "Comfy-Org/Qwen-Image_ComfyUI",
+    "repo_path": "split_files/vae/qwen_image_vae.safetensors",
+    "revision": "1aa820614e18946df5eafe61d4ede2a34b18f37a",
+    "precision": "FP32",
+    "license": "apache-2.0",
+    "download_date": "2026-12-05",
+    "tool": "modelscope CLI (Python312 site-packages)"
+  },
+  {
+    "file": "qwen_image_edit_2511_fp8mixed.safetensors",
+    "comfy_dir": "models/diffusion_models",
+    "bytes": 20533762817,
+    "sha256_local": "c9fdc158e46d3b61ef75f21ae866ca2fe808bf4a53643120d1c1e87c19280a4e",
+    "sha256_registry": "c9fdc158e46d3b61ef75f21ae866ca2fe808bf4a53643120d1c1e87c19280a4e",
+    "match": true,
+    "repo": "Comfy-Org/Qwen-Image-Edit_ComfyUI",
+    "repo_path": "split_files/diffusion_models/qwen_image_edit_2511_fp8mixed.safetensors",
+    "revision": "023994c5dd8810b75bf1fe4a517ce50845d0b4c1",
+    "precision": "FP8 mixed",
+    "license": "apache-2.0",
+    "download_date": "2026-12-05",
+    "tool": "modelscope CLI (Python312 site-packages)"
+  }
+]

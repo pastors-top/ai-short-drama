@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-05",
+  "comfyui": {
+    "version": "0.42.5",
+    "commit": "483dae4326356b81de05d27aca3f433dd323cc25",
+    "launch": "../python/python.exe -s main.py --port 8188 --disable-auto-launch --lowvram"
+  },
+  "python": "3.13.11",
+  "torch": "2.13.0+cu130",
+  "cuda": "13.0",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5060",
+    "vram_mib": 8151,
+    "driver": "610.88"
+  },
+  "ram_gb": 64,
+  "workflow_source": "comfyui_workflow_templates_json/templates/image_qwen_Image_2512.json (subgraph Text to Image (Qwen-Image 2512))"
+}

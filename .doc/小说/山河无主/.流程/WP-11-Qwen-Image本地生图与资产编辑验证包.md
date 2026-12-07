@@ -1,7 +1,7 @@
 # 《山河无主》WP-11：Qwen-Image 本地生图与资产编辑验证包
 
 - 编号：SH-WP-11-QWEN-IMAGE
-- 版本：V1.0（验证方案，非实验结果、非生产选型冻结）
+- 版本：V1.1（验证方案，非实验结果、非生产选型冻结；BF16 各档不在本机验证范围）
 - 日期：2026-12-05
 - 环境：ComfyUI 3.2；RTX 5060 8GB；系统内存 64GB；NVMe SSD
 - 下载策略：ModelScope（魔搭）优先；Comfy-Org 官方 ComfyUI 单文件仓库优先
@@ -59,9 +59,10 @@ ModelScope：
 量化、采样步数、分辨率和 Offload 是不同变量，必须分开测。
 
 - Qwen-Image-2512 FP8 E4M3FN：首选 ComfyUI 基线。
-- Qwen-Image-2512 BF16：高精度参照；8GB 本机不作为默认运行目标。
+- Qwen-Image-2512 BF16：**不纳入本机验证**（8GB 显存与 64GB 内存/提交上限不足），不作精度参照。
 - Edit-2511 INT8 ConvRot：仅当官方 ModelScope 仓库存在准确文件且当前加载器支持时纳入。
-- Edit-2511 BF16：官方模板权重，先做资源评估。
+- Edit-2511 FP8mixed：Edit 路线基线，官方 Comfy-Org 仓库在册。
+- Edit-2511 BF16：**不纳入本机验证**，不下载、不评估。
 - Lightning 4-step LoRA：独立加速对照，不作为质量基线。
 
 注意：DiT FP8 不代表文本编码器也为 FP8。官方模板的 qwen_2.5_vl_7b_fp8_scaled 是独立文本编码器，必须逐组件记录精度。
@@ -111,7 +112,7 @@ https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_qwen_I
 模板：
 https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_qwen_image_edit_2511.json
 
-文件大小为官方模板标注参考值，下载前须核对 ModelScope 当前仓库。Edit-2511 BF16 权重很大，不能因为 RAM 为 64GB 就认定 8GB GPU + Offload 必然稳定。
+文件大小为官方模板标注参考值，下载前须核对 ModelScope 当前仓库。表内 BF16 行只作官方模板口径记录，本机不下载、不验证：64GB 内存无法承载 BF16 DiT 加文本编码器的提交峰值。
 
 ### 3.4 下载工具与命令
 
@@ -211,7 +212,7 @@ Qwen-Image-2512 FP8 DiT 文件约 19GB，Text Encoder 约 8.7GB，远超 8GB 显
 ### 8.1 文生图
 - A1：2512 FP8 + FP8 Text Encoder + 标准采样，质量基线。
 - A2：同 A1，仅加入 Lightning 4-step LoRA，速度/质量折损对照。
-- A3：2512 BF16（资源允许且有准确官方权重时）+ 固定编码器 + 标准采样，高精度参照。
+- A3：2512 BF16 —— 本机不验证，取消；不设高精度参照档。
 
 一次只改变采样或 DiT 精度。若权重训练来源或工作流不同，只能作路线对照，不能得出纯量化损失结论。
 
@@ -226,9 +227,10 @@ Qwen-Image-2512 FP8 DiT 文件约 19GB，Text Encoder 约 8.7GB，远超 8GB 显
 
 ### 8.3 运行对照
 - FP8 + 标准采样。
-- BF16 + 标准采样（资源允许时）。
+- FP8mixed（Edit-2511）标准采样。
 - FP8 + Lightning 4 steps。
 - Edit-2511 INT8 ConvRot（仅官方文件、官方加载路径确认后）。
+- BF16 各档不在本机运行对照内。
 
 记录质量、身份漂移、未编辑区域变化、生成时间、显存/RAM/提交内存/页面文件、OOM 和重试次数。
 
@@ -255,8 +257,8 @@ Qwen-Image-2512 FP8 DiT 文件约 19GB，Text Encoder 约 8.7GB，远超 8GB 显
 - WP-11.0 环境盘点：记录 ComfyUI build、Python、PyTorch、CUDA、驱动、GPU；加载两个官方模板但不 Queue。
 - WP-11.1 本地权重盘点：检查已有模型、Text Encoder、VAE、LoRA；记录大小、SHA-256、来源、许可证；不重复下载。
 - WP-11.2 Qwen-Image-2512：只下载缺失的官方 FP8 组件；先单张低风险测试，再测 T01/T02/T04；标准采样先建基线，Lightning 独立对照。
-- WP-11.3 Qwen-Image-Edit-2511：先确认 ComfyUI 3.2 模板和加载器；Edit BF16 很大，先资源评估；先单张局部编辑，再测身份和场景保持。
-- WP-11.4 质量/资源对照：固定输入比较标准采样、Lightning、FP8/BF16（可执行时）；不混不同分辨率和参考图。
+- WP-11.3 Qwen-Image-Edit-2511：先确认 ComfyUI 3.2 模板和加载器；DiT 用官方 fp8mixed；先单张局部编辑，再测身份和场景保持。
+- WP-11.4 质量/资源对照：固定输入比较标准采样与 Lightning 4 step；不混不同分辨率和参考图；BF16 不在本机对照内。
 - WP-11.5 生产适配评估：若通过，提出接入角色卡、场景卡、道具卡、资产 SHA 清单的方案；不直接替换 Anycook，须经 Owner 决策。
 
 缺日志、图片输出、资源记录和独立验收，不得标记通过。
@@ -288,7 +290,7 @@ Qwen-Image-2512 FP8 DiT 文件约 19GB，Text Encoder 约 8.7GB，远超 8GB 显
 - 8GB OOM 或持续换页：记录资源瓶颈，停止极限重试。
 - Edit 导致身份关键区域漂移：停止批量编辑，回到定妆/首帧。
 - 同一缺陷两轮未改善：停止随机重抽，定位输入、提示词、模型或工作流。
-- 未经 Owner 批准，不下载高体积 BF16 组合、不启动云 GPU、不训练、不批量生成。
+- 不下载任何 BF16 权重（本机不验证 BF16）；不启动云 GPU、不训练、不批量生成。
 
 ## 13. 官方参考
 
